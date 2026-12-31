@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:27:47Z",
+  "generatedAt": "2026-12-31T10:34:31Z",
   "fxUsdJpy": 162.53,
   "fxSource": "frankfurter.dev",
   "affiliates": {
@@ -11,10 +11,10 @@
     "apifyStoreUrl": "https://apify.com/safeagent-labs"
   },
   "stats": {
-    "totalDeals": 65,
+    "totalDeals": 64,
     "totalScannedRaw": 2597,
-    "filteredTraps": 1720,
-    "soldCompsAnalyzed": 478,
+    "filteredTraps": 1722,
+    "soldCompsAnalyzed": 477,
     "avgDiscountPct": 25.1,
     "categories": {
       "cameras": {
@@ -31,7 +31,7 @@
       },
       "retro": {
         "label": "Retro Consoles & Audio",
-        "count": 21
+        "count": 20
       }
     }
   },
@@ -49,7 +49,7 @@
       "priceUsd": 56.6,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 60.0,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -84,7 +84,7 @@
       "priceUsd": 58.45,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 58.7,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -190,7 +190,7 @@
       "priceUsd": 70.76,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 50.0,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -226,7 +226,7 @@
       "priceUsd": 70.76,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 50.0,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -397,7 +397,7 @@
       "priceUsd": 81.22,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 42.6,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -496,12 +496,12 @@
       "model": "Pikachu PSA 10",
       "titleEn": "Pikachu PSA 10 · 136/103",
       "titleJa": "【PSA10】ピカチュウ 30th 復刻 136/103 M6a クラシックコレクション",
-      "priceJpy": 13900,
-      "priceUsd": 85.52,
+      "priceJpy": 13500,
+      "priceUsd": 83.06,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
-      "discountPct": 39.5,
+      "soldSampleCount": 43,
+      "discountPct": 41.3,
       "isBuyItNow": true,
       "bidCount": 0,
       "likeCount": 0,
@@ -536,7 +536,7 @@
       "priceUsd": 85.52,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 39.5,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -777,7 +777,7 @@
       "priceUsd": 101.52,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 28.2,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -935,41 +935,6 @@
       }
     },
     {
-      "id": "paypay-z759598998",
-      "source": "paypay_flea",
-      "sourceLabel": "PayPay Flea Market",
-      "category": "retro",
-      "categoryLabel": "Retro Consoles & Audio",
-      "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · Blue / Metallic / New 3DS LL · Excellent",
-      "titleJa": "Newニンテンドー3DS LL メタリックブルー 本体",
-      "priceJpy": 15000,
-      "priceUsd": 92.29,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 26.8,
-      "isBuyItNow": true,
-      "bidCount": 0,
-      "likeCount": 2,
-      "endTime": "2027-12-31T08:37:55Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a44920f6f63daac5d7a592c78a29b4ab4e47769c/i-img1200x1200-1798706263428kowry9.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-      "conditionBadges": [
-        "Free JP Ship",
-        "Buy It Now",
-        "Excellent"
-      ],
-      "safetyVerified": true,
-      "estProxyFeeUsd": 14.0,
-      "links": {
-        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759598998",
-        "buyee": "https://buyee.jp/paypayfleamarket/item/z759598998",
-        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759598998/2_1/",
-        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
-      }
-    },
-    {
       "id": "yahoo-l1258199414",
       "source": "yahoo_auctions",
       "sourceLabel": "Yahoo! Auctions JP",
@@ -1000,6 +965,41 @@
         "zenmarket": "https://zenmarket.jp/auction.aspx?itemCode=l1258199414",
         "fromJapan": "https://www.fromjapan.co.jp/japan/en/auction/yahoo/input/l1258199414/",
         "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Game+Boy+Advance+SP+console+Japan&LH_Sold=1&LH_Complete=1"
+      }
+    },
+    {
+      "id": "paypay-z759598998",
+      "source": "paypay_flea",
+      "sourceLabel": "PayPay Flea Market",
+      "category": "retro",
+      "categoryLabel": "Retro Consoles & Audio",
+      "model": "Nintendo 3DS LL",
+      "titleEn": "Nintendo 3DS LL · Blue / Metallic / New 3DS LL · Excellent",
+      "titleJa": "Newニンテンドー3DS LL メタリックブルー 本体",
+      "priceJpy": 15000,
+      "priceUsd": 92.29,
+      "soldMedianJpy": 19500,
+      "soldMedianUsd": 119.98,
+      "soldSampleCount": 38,
+      "discountPct": 23.1,
+      "isBuyItNow": true,
+      "bidCount": 0,
+      "likeCount": 2,
+      "endTime": "2027-12-31T08:37:55Z",
+      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a44920f6f63daac5d7a592c78a29b4ab4e47769c/i-img1200x1200-1798706263428kowry9.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "conditionBadges": [
+        "Free JP Ship",
+        "Buy It Now",
+        "Excellent"
+      ],
+      "safetyVerified": true,
+      "estProxyFeeUsd": 14.0,
+      "links": {
+        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759598998",
+        "buyee": "https://buyee.jp/paypayfleamarket/item/z759598998",
+        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
+        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759598998/2_1/",
+        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
       }
     },
     {
@@ -1085,7 +1085,7 @@
       "priceUsd": 113.83,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 19.5,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -1257,7 +1257,7 @@
       "priceUsd": 115.67,
       "soldMedianJpy": 22980,
       "soldMedianUsd": 141.39,
-      "soldSampleCount": 45,
+      "soldSampleCount": 43,
       "discountPct": 18.2,
       "isBuyItNow": true,
       "bidCount": 0,
@@ -1416,76 +1416,6 @@
         "zenmarket": "https://zenmarket.jp/auction.aspx?itemCode=h1258293572",
         "fromJapan": "https://www.fromjapan.co.jp/japan/en/auction/yahoo/input/h1258293572/",
         "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=King+Seiko+watch+Japan&LH_Sold=1&LH_Complete=1"
-      }
-    },
-    {
-      "id": "yahoo-j1258417102",
-      "source": "yahoo_auctions",
-      "sourceLabel": "Yahoo! Auctions JP",
-      "category": "retro",
-      "categoryLabel": "Retro Consoles & Audio",
-      "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · White · Tested Working",
-      "titleJa": "ニンテンドー3DSLL ミントホワイト　本体動作品　送料無料　付属品付き Nintendo 任天堂",
-      "priceJpy": 16980,
-      "priceUsd": 104.47,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 17.2,
-      "isBuyItNow": true,
-      "bidCount": 0,
-      "likeCount": 0,
-      "endTime": "2027-01-03T11:04:04Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/fefe22617f71c1fd1c619074470e56bc5fdb380f53f6dbcbd5657f7af424ca26/i-img1200x1170-17987113525215goiwog293.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-      "conditionBadges": [
-        "Tested Working",
-        "Free JP Ship",
-        "Buy It Now"
-      ],
-      "safetyVerified": true,
-      "estProxyFeeUsd": 14.0,
-      "links": {
-        "source": "https://page.auctions.yahoo.co.jp/jp/auction/j1258417102",
-        "buyee": "https://buyee.jp/item/yahoo/auction/j1258417102",
-        "zenmarket": "https://zenmarket.jp/auction.aspx?itemCode=j1258417102",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/auction/yahoo/input/j1258417102/",
-        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
-      }
-    },
-    {
-      "id": "paypay-z759663330",
-      "source": "paypay_flea",
-      "sourceLabel": "PayPay Flea Market",
-      "category": "retro",
-      "categoryLabel": "Retro Consoles & Audio",
-      "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · Black / Red · Good",
-      "titleJa": "Nintendo 3DS LL 本体 レッド×ブラック【中古品】",
-      "priceJpy": 17000,
-      "priceUsd": 104.6,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 17.1,
-      "isBuyItNow": true,
-      "bidCount": 0,
-      "likeCount": 0,
-      "endTime": "2027-12-31T10:18:00Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a4acc90d90368afe647ab2a93e0289cb8e70321e/i-img1200x900-1798712195274tmnf57.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-      "conditionBadges": [
-        "Free JP Ship",
-        "Buy It Now",
-        "Good"
-      ],
-      "safetyVerified": true,
-      "estProxyFeeUsd": 14.0,
-      "links": {
-        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759663330",
-        "buyee": "https://buyee.jp/paypayfleamarket/item/z759663330",
-        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759663330/2_1/",
-        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
       }
     },
     {
@@ -1729,41 +1659,6 @@
       }
     },
     {
-      "id": "paypay-z759581172",
-      "source": "paypay_flea",
-      "sourceLabel": "PayPay Flea Market",
-      "category": "retro",
-      "categoryLabel": "Retro Consoles & Audio",
-      "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · White / Pink · Tested Working",
-      "titleJa": "ニンテンドー3DSLL ピンクホワイト　本体動作品　送料無料　付属品付き Nintendo 任天堂",
-      "priceJpy": 17800,
-      "priceUsd": 109.52,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 13.2,
-      "isBuyItNow": true,
-      "bidCount": 0,
-      "likeCount": 1,
-      "endTime": "2027-12-31T08:13:31Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/6f8f601762bf144d5419282edc25fff187360ac3/i-img1200x1200-17987047641659mna5y.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-      "conditionBadges": [
-        "Tested Working",
-        "Free JP Ship",
-        "Buy It Now"
-      ],
-      "safetyVerified": true,
-      "estProxyFeeUsd": 14.0,
-      "links": {
-        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759581172",
-        "buyee": "https://buyee.jp/paypayfleamarket/item/z759581172",
-        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759581172/2_1/",
-        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
-      }
-    },
-    {
       "id": "paypay-z339936148",
       "source": "paypay_flea",
       "sourceLabel": "PayPay Flea Market",
@@ -1799,27 +1694,61 @@
       }
     },
     {
-      "id": "paypay-z759614038",
+      "id": "yahoo-j1258417102",
+      "source": "yahoo_auctions",
+      "sourceLabel": "Yahoo! Auctions JP",
+      "category": "retro",
+      "categoryLabel": "Retro Consoles & Audio",
+      "model": "Nintendo 3DS LL",
+      "titleEn": "Nintendo 3DS LL · White · Tested Working",
+      "titleJa": "ニンテンドー3DSLL ミントホワイト　本体動作品　送料無料　付属品付き Nintendo 任天堂",
+      "priceJpy": 16980,
+      "priceUsd": 104.47,
+      "soldMedianJpy": 19500,
+      "soldMedianUsd": 119.98,
+      "soldSampleCount": 38,
+      "discountPct": 12.9,
+      "isBuyItNow": true,
+      "bidCount": 0,
+      "likeCount": 0,
+      "endTime": "2027-01-03T11:04:04Z",
+      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/fefe22617f71c1fd1c619074470e56bc5fdb380f53f6dbcbd5657f7af424ca26/i-img1200x1170-17987113525215goiwog293.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "conditionBadges": [
+        "Tested Working",
+        "Free JP Ship",
+        "Buy It Now"
+      ],
+      "safetyVerified": true,
+      "estProxyFeeUsd": 14.0,
+      "links": {
+        "source": "https://page.auctions.yahoo.co.jp/jp/auction/j1258417102",
+        "buyee": "https://buyee.jp/item/yahoo/auction/j1258417102",
+        "zenmarket": "https://zenmarket.jp/auction.aspx?itemCode=j1258417102",
+        "fromJapan": "https://www.fromjapan.co.jp/japan/en/auction/yahoo/input/j1258417102/",
+        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
+      }
+    },
+    {
+      "id": "paypay-z759663330",
       "source": "paypay_flea",
       "sourceLabel": "PayPay Flea Market",
       "category": "retro",
       "categoryLabel": "Retro Consoles & Audio",
       "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · White / Pink · Boxed",
-      "titleJa": "ニンテンドー3DS LL ピンク×ホワイト 本体 箱付き",
-      "priceJpy": 18000,
-      "priceUsd": 110.75,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 12.2,
+      "titleEn": "Nintendo 3DS LL · Black / Red · Good",
+      "titleJa": "Nintendo 3DS LL 本体 レッド×ブラック【中古品】",
+      "priceJpy": 17000,
+      "priceUsd": 104.6,
+      "soldMedianJpy": 19500,
+      "soldMedianUsd": 119.98,
+      "soldSampleCount": 38,
+      "discountPct": 12.8,
       "isBuyItNow": true,
       "bidCount": 0,
       "likeCount": 0,
-      "endTime": "2027-12-31T08:59:03Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/dd59ef74efe47a7d30f694431ea4e324bde2f772/i-img900x1200-1798707132199la2evs.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "endTime": "2027-12-31T10:18:00Z",
+      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/a4acc90d90368afe647ab2a93e0289cb8e70321e/i-img1200x900-1798712195274tmnf57.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
       "conditionBadges": [
-        "Boxed",
         "Free JP Ship",
         "Buy It Now",
         "Good"
@@ -1827,10 +1756,10 @@
       "safetyVerified": true,
       "estProxyFeeUsd": 14.0,
       "links": {
-        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759614038",
-        "buyee": "https://buyee.jp/paypayfleamarket/item/z759614038",
+        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759663330",
+        "buyee": "https://buyee.jp/paypayfleamarket/item/z759663330",
         "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759614038/2_1/",
+        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759663330/2_1/",
         "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
       }
     },
@@ -2025,7 +1954,7 @@
       "discountPct": 10.3,
       "isBuyItNow": false,
       "bidCount": 1,
-      "likeCount": 9,
+      "likeCount": 11,
       "endTime": "2027-01-03T12:30:04Z",
       "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/c0a940386c6bdfd103e7866a08f6f81d639413017c63bb3f2a4f355113b44702/i-img1064x800-17986336792362062f9eey8.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
       "conditionBadges": [
@@ -2111,6 +2040,77 @@
       }
     },
     {
+      "id": "paypay-z759581172",
+      "source": "paypay_flea",
+      "sourceLabel": "PayPay Flea Market",
+      "category": "retro",
+      "categoryLabel": "Retro Consoles & Audio",
+      "model": "Nintendo 3DS LL",
+      "titleEn": "Nintendo 3DS LL · White / Pink · Tested Working",
+      "titleJa": "ニンテンドー3DSLL ピンクホワイト　本体動作品　送料無料　付属品付き Nintendo 任天堂",
+      "priceJpy": 17800,
+      "priceUsd": 109.52,
+      "soldMedianJpy": 19500,
+      "soldMedianUsd": 119.98,
+      "soldSampleCount": 38,
+      "discountPct": 8.7,
+      "isBuyItNow": true,
+      "bidCount": 0,
+      "likeCount": 1,
+      "endTime": "2027-12-31T08:13:31Z",
+      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/6f8f601762bf144d5419282edc25fff187360ac3/i-img1200x1200-17987047641659mna5y.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "conditionBadges": [
+        "Tested Working",
+        "Free JP Ship",
+        "Buy It Now"
+      ],
+      "safetyVerified": true,
+      "estProxyFeeUsd": 14.0,
+      "links": {
+        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759581172",
+        "buyee": "https://buyee.jp/paypayfleamarket/item/z759581172",
+        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
+        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759581172/2_1/",
+        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
+      }
+    },
+    {
+      "id": "paypay-z759614038",
+      "source": "paypay_flea",
+      "sourceLabel": "PayPay Flea Market",
+      "category": "retro",
+      "categoryLabel": "Retro Consoles & Audio",
+      "model": "Nintendo 3DS LL",
+      "titleEn": "Nintendo 3DS LL · White / Pink · Boxed",
+      "titleJa": "ニンテンドー3DS LL ピンク×ホワイト 本体 箱付き",
+      "priceJpy": 18000,
+      "priceUsd": 110.75,
+      "soldMedianJpy": 19500,
+      "soldMedianUsd": 119.98,
+      "soldSampleCount": 38,
+      "discountPct": 7.7,
+      "isBuyItNow": true,
+      "bidCount": 0,
+      "likeCount": 0,
+      "endTime": "2027-12-31T08:59:03Z",
+      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/dd59ef74efe47a7d30f694431ea4e324bde2f772/i-img900x1200-1798707132199la2evs.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+      "conditionBadges": [
+        "Boxed",
+        "Free JP Ship",
+        "Buy It Now",
+        "Good"
+      ],
+      "safetyVerified": true,
+      "estProxyFeeUsd": 14.0,
+      "links": {
+        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759614038",
+        "buyee": "https://buyee.jp/paypayfleamarket/item/z759614038",
+        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
+        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759614038/2_1/",
+        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
+      }
+    },
+    {
       "id": "yahoo-e1257666003",
       "source": "yahoo_auctions",
       "sourceLabel": "Yahoo! Auctions JP",
@@ -2141,41 +2141,6 @@
         "zenmarket": "https://zenmarket.jp/auction.aspx?itemCode=e1257666003",
         "fromJapan": "https://www.fromjapan.co.jp/japan/en/auction/yahoo/input/e1257666003/",
         "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Ricoh+GR+III+digital+camera&LH_Sold=1&LH_Complete=1"
-      }
-    },
-    {
-      "id": "paypay-z759591312",
-      "source": "paypay_flea",
-      "sourceLabel": "PayPay Flea Market",
-      "category": "retro",
-      "categoryLabel": "Retro Consoles & Audio",
-      "model": "Nintendo 3DS LL",
-      "titleEn": "Nintendo 3DS LL · Black / Metallic / New 3DS LL · Excellent",
-      "titleJa": "Newニンテンドー3DS LL メタリックブラック 本体",
-      "priceJpy": 19000,
-      "priceUsd": 116.9,
-      "soldMedianJpy": 20500,
-      "soldMedianUsd": 126.13,
-      "soldSampleCount": 37,
-      "discountPct": 7.3,
-      "isBuyItNow": true,
-      "bidCount": 0,
-      "likeCount": 1,
-      "endTime": "2027-12-31T08:28:33Z",
-      "imageUrl": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/users/5a79cfe7754b12ea657f185fd5693081e36009a0/i-img1200x1200-17987056597856lug2j.jpg?pri=l&w=600&h=600&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
-      "conditionBadges": [
-        "Free JP Ship",
-        "Buy It Now",
-        "Excellent"
-      ],
-      "safetyVerified": true,
-      "estProxyFeeUsd": 14.0,
-      "links": {
-        "source": "https://paypayfleamarket.yahoo.co.jp/item/z759591312",
-        "buyee": "https://buyee.jp/paypayfleamarket/item/z759591312",
-        "zenmarket": "https://zenmarket.jp/en/yahoo.aspx?q=Nintendo%203DS%20LL%20%E6%9C%AC%E4%BD%93",
-        "fromJapan": "https://www.fromjapan.co.jp/japan/en/special/order/confirm/https%3A%2F%2Fpaypayfleamarket.yahoo.co.jp%2Fitem%2Fz759591312/2_1/",
-        "ebayComps": "https://www.ebay.com/sch/i.html?_nkw=Nintendo+3DS+LL+console+Japan&LH_Sold=1&LH_Complete=1"
       }
     },
     {
