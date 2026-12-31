@@ -1,0 +1,1515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JP Vault Radar — Undervalued Japan Auctions &amp; Flea Finds</title>
+<meta name="description" content="Auto-refreshed English radar tracking undervalued vintage cameras, Pokemon TCG, JDM watches, and retro consoles on Yahoo! Auctions JP and PayPay Flea Market.">
+<link rel="alternate" type="application/rss+xml" title="JP Vault Radar RSS Feed" href="./feed.xml">
+<style>
+:root{
+  --bg:#080c14;
+  --surface:#0f1623;
+  --surface-hover:#141e30;
+  --surface-deep:#0a101b;
+  --line:rgba(148,163,184,0.14);
+  --line-strong:rgba(148,163,184,0.28);
+  --text:#f1f5f9;
+  --text-sub:#94a3b8;
+  --text-dim:#64748b;
+  --emerald:#10b981;
+  --emerald-soft:rgba(16,185,129,0.14);
+  --emerald-line:rgba(16,185,129,0.36);
+  --amber:#f59e0b;
+  --amber-soft:rgba(245,158,11,0.13);
+  --amber-line:rgba(245,158,11,0.34);
+  --sky:#38bdf8;
+  --sky-soft:rgba(56,189,248,0.12);
+  --sky-line:rgba(56,189,248,0.34);
+  --rose:#fb7185;
+  --rose-soft:rgba(251,113,133,0.14);
+  --radius:14px;
+  --radius-sm:9px;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;overflow-x:hidden;background:
+  radial-gradient(ellipse 70% 42% at 15% -6%,rgba(16,185,129,0.11),transparent 62%),
+  radial-gradient(ellipse 60% 38% at 88% -8%,rgba(56,189,248,0.09),transparent 60%),
+  var(--bg);
+}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wrap{width:100%;max-width:1380px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* Top bar */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:rgba(8,12,20,0.84);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  min-height:64px;padding-top:8px;padding-bottom:8px;
+}
+.brand-group{display:flex;align-items:center;gap:12px;min-width:0}
+.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;flex-shrink:0}
+.brand-mark{
+  width:34px;height:34px;border-radius:10px;
+  display:grid;place-items:center;
+  background:linear-gradient(145deg,rgba(16,185,129,0.22),rgba(56,189,248,0.12));
+  border:1px solid rgba(16,185,129,0.4);
+  box-shadow:0 0 18px rgba(16,185,129,0.16);
+}
+.brand-name{font-size:15px;font-weight:800;letter-spacing:0.1em;color:#f8fafc}
+.brand-name span{color:var(--emerald)}
+.live-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:4px 10px;border-radius:999px;
+  background:var(--emerald-soft);border:1px solid var(--emerald-line);
+  font-size:10.5px;font-weight:700;letter-spacing:0.08em;color:#6ee7b7;
+  white-space:nowrap;
+}
+.pulse-dot{
+  width:7px;height:7px;border-radius:50%;background:var(--emerald);
+  box-shadow:0 0 0 0 rgba(16,185,129,0.7);
+  animation:radarPulse 2.2s infinite;
+}
+@keyframes radarPulse{
+  0%{box-shadow:0 0 0 0 rgba(16,185,129,0.65)}
+  70%{box-shadow:0 0 0 7px rgba(16,185,129,0)}
+  100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}
+}
+.nav-actions{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;flex-shrink:0}
+.nav-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  height:34px;padding:0 11px;border-radius:8px;
+  background:var(--surface);border:1px solid var(--line);
+  font-size:12px;font-weight:600;color:var(--text-sub);
+  white-space:nowrap;transition:border-color .16s,color .16s,background .16s;
+}
+.nav-btn:hover{border-color:var(--line-strong);color:var(--text);background:var(--surface-hover)}
+.nav-btn.saved-active{border-color:rgba(251,113,133,0.48);color:#fda4af;background:var(--rose-soft)}
+.nav-btn .cnt{
+  font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:999px;
+  background:rgba(148,163,184,0.14);color:var(--text);
+}
+.nav-btn.saved-active .cnt{background:rgba(251,113,133,0.22);color:#fecdd3}
+
+/* Hero */
+.hero{
+  position:relative;padding:22px 0 18px;
+  background-image:
+    linear-gradient(to right,rgba(148,163,184,0.035) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(148,163,184,0.035) 1px,transparent 1px);
+  background-size:44px 44px;
+  border-bottom:1px solid var(--line);
+}
+.hero-head{max-width:860px;margin-bottom:16px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--sky);margin-bottom:10px;
+}
+.eyebrow-sep{color:var(--text-dim)}
+.hero h1{
+  margin:0 0 10px;font-size:clamp(26px,3.6vw,40px);line-height:1.12;
+  letter-spacing:-0.028em;font-weight:800;color:#f8fafc;
+}
+.hero p{
+  margin:0;max-width:720px;font-size:14.5px;line-height:1.55;color:var(--text-sub);
+}
+.hero p em{color:#cbd5e1;font-style:italic}
+.kpi-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;
+}
+.kpi{
+  background:linear-gradient(180deg,rgba(15,22,35,0.95),rgba(11,17,28,0.95));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:15px 16px;min-width:0;position:relative;overflow:hidden;
+}
+.kpi::after{
+  content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(148,163,184,0.18),transparent);
+}
+.kpi.k-emerald::after{background:linear-gradient(90deg,rgba(16,185,129,0.7),transparent 85%)}
+.kpi.k-amber::after{background:linear-gradient(90deg,rgba(245,158,11,0.7),transparent 85%)}
+.kpi.k-sky::after{background:linear-gradient(90deg,rgba(56,189,248,0.7),transparent 85%)}
+.kpi-label{
+  display:flex;align-items:center;gap:6px;
+  font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  color:var(--text-sub);margin-bottom:8px;
+}
+.kpi-val{
+  font-family:var(--mono);font-variant-numeric:tabular-nums;
+  font-size:clamp(22px,2.2vw,28px);font-weight:800;line-height:1.1;color:#f8fafc;
+}
+.kpi-val.c-emerald{color:#34d399}
+.kpi-val.c-amber{color:#fbbf24}
+.kpi-val.c-sky{color:#7dd3fc}
+.kpi-sub{
+  margin-top:6px;font-size:11.5px;color:var(--text-dim);line-height:1.35;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+
+/* Filter Toolbar */
+.controls{padding:18px 0 12px}
+.cat-tabs{
+  display:flex;align-items:center;gap:8px;overflow-x:auto;
+  padding-bottom:6px;margin-bottom:12px;scrollbar-width:thin;
+}
+.cat-tabs::-webkit-scrollbar{height:4px}
+.cat-tabs::-webkit-scrollbar-thumb{background:rgba(148,163,184,0.22);border-radius:99px}
+.tab{
+  display:inline-flex;align-items:center;gap:7px;
+  height:36px;padding:0 13px;border-radius:999px;
+  background:var(--surface);border:1px solid var(--line);
+  font-size:12.5px;font-weight:600;color:var(--text-sub);
+  white-space:nowrap;flex-shrink:0;transition:all .15s;
+}
+.tab:hover{border-color:var(--line-strong);color:var(--text)}
+.tab.active{
+  background:rgba(56,189,248,0.14);border-color:rgba(56,189,248,0.48);color:#e0f2fe;
+}
+.tab.tab-saved.active{
+  background:var(--rose-soft);border-color:rgba(251,113,133,0.48);color:#ffe4e6;
+}
+.tab-badge{
+  font-family:var(--mono);font-size:11px;font-weight:700;
+  padding:1px 6px;border-radius:999px;background:rgba(148,163,184,0.13);color:#cbd5e1;
+}
+.tab.active .tab-badge{background:rgba(56,189,248,0.22);color:#bae6fd}
+.tab.tab-saved.active .tab-badge{background:rgba(251,113,133,0.25);color:#fecdd3}
+
+.filter-bar{
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px;
+}
+.search-box{
+  position:relative;flex:1 1 240px;min-width:190px;display:flex;align-items:center;
+}
+.search-box svg.s-ico{
+  position:absolute;left:11px;color:var(--text-dim);pointer-events:none;
+}
+.search-box input{
+  width:100%;height:36px;padding:0 32px 0 35px;border-radius:var(--radius-sm);
+  background:var(--surface-deep);border:1px solid var(--line);
+  font-size:13px;color:var(--text);outline:none;transition:border-color .15s;
+}
+.search-box input::placeholder{color:var(--text-dim)}
+.search-box input:focus{border-color:var(--sky)}
+.clear-q{
+  position:absolute;right:7px;width:22px;height:22px;border-radius:6px;
+  border:0;background:transparent;color:var(--text-dim);display:none;place-items:center;
+}
+.clear-q.show{display:grid}
+.clear-q:hover{color:var(--text);background:rgba(148,163,184,0.14)}
+
+.sel{
+  height:36px;padding:0 28px 0 11px;border-radius:var(--radius-sm);
+  background:var(--surface-deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 9px center;
+  border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--text);
+  appearance:none;outline:none;cursor:pointer;
+}
+.sel:focus{border-color:var(--sky)}
+
+.disc-group{
+  display:inline-flex;align-items:center;padding:3px;border-radius:var(--radius-sm);
+  background:var(--surface-deep);border:1px solid var(--line);gap:2px;
+}
+.disc-btn{
+  height:28px;padding:0 9px;border-radius:6px;border:0;background:transparent;
+  font-size:11.5px;font-weight:700;color:var(--text-sub);white-space:nowrap;
+  transition:all .14s;
+}
+.disc-btn:hover{color:var(--text)}
+.disc-btn.active{background:var(--emerald-soft);color:#6ee7b7;box-shadow:inset 0 0 0 1px var(--emerald-line)}
+
+.bin-switch{
+  display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 11px;
+  border-radius:var(--radius-sm);background:var(--surface-deep);border:1px solid var(--line);
+  font-size:12.5px;font-weight:600;color:var(--text-sub);white-space:nowrap;
+  transition:border-color .15s,color .15s;
+}
+.bin-switch[aria-pressed="true"]{border-color:var(--emerald-line);color:#a7f3d0;background:rgba(16,185,129,0.08)}
+.sw-track{
+  width:30px;height:17px;border-radius:99px;background:rgba(148,163,184,0.24);
+  position:relative;transition:background .16s;flex-shrink:0;
+}
+.sw-thumb{
+  position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;
+  background:#cbd5e1;transition:transform .16s,background .16s;
+}
+.bin-switch[aria-pressed="true"] .sw-track{background:var(--emerald)}
+.bin-switch[aria-pressed="true"] .sw-thumb{transform:translateX(13px);background:#042f2e}
+
+.results-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-top:12px;font-size:12.5px;color:var(--text-sub);min-height:22px;flex-wrap:wrap;
+}
+.reset-link{
+  border:0;background:transparent;padding:0;color:var(--sky);
+  font-size:12px;font-weight:600;cursor:pointer;
+}
+.reset-link:hover{text-decoration:underline}
+
+/* Cards Grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:16px;padding:6px 0 40px;
+}
+.card{
+  display:flex;flex-direction:column;min-width:0;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+.card:hover{
+  transform:translateY(-2px);border-color:var(--line-strong);
+  box-shadow:0 14px 30px rgba(0,0,0,0.34);
+}
+.card.hot-deal{border-color:rgba(16,185,129,0.28)}
+.card.hot-deal:hover{border-color:rgba(16,185,129,0.52);box-shadow:0 16px 34px rgba(16,185,129,0.12)}
+
+.media{
+  position:relative;aspect-ratio:4/3;background:var(--surface-deep);overflow:hidden;
+  border-bottom:1px solid var(--line);
+}
+.media img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .3s ease;
+}
+.card:hover .media img{transform:scale(1.035)}
+.media-fallback{
+  width:100%;height:100%;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 40%,rgba(56,189,248,0.09),rgba(8,12,20,0.96) 72%);
+  color:var(--text-dim);text-align:center;padding:16px;
+}
+.media-fallback .fb-lbl{margin-top:8px;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#475569}
+
+.badge-disc{
+  position:absolute;top:10px;left:10px;z-index:2;
+  display:inline-flex;align-items:center;gap:4px;
+  padding:4px 9px;border-radius:7px;
+  background:rgba(6,78,59,0.92);border:1px solid rgba(52,211,153,0.55);
+  color:#6ee7b7;font-family:var(--mono);font-size:13px;font-weight:800;
+  box-shadow:0 4px 12px rgba(0,0,0,0.45);
+}
+.badge-disc.deep{background:linear-gradient(135deg,#059669,#047857);color:#ecfdf5;border-color:#6ee7b7}
+
+.media-top-r{
+  position:absolute;top:10px;right:10px;z-index:2;
+  display:flex;align-items:center;gap:6px;
+}
+.src-pill{
+  padding:4px 7px;border-radius:6px;
+  background:rgba(8,12,20,0.82);border:1px solid rgba(148,163,184,0.28);
+  backdrop-filter:blur(6px);
+  font-size:10px;font-weight:800;letter-spacing:0.06em;color:#e2e8f0;
+}
+.src-pill.pp{border-color:rgba(245,158,11,0.45);color:#fde68a}
+.save-btn{
+  width:29px;height:29px;border-radius:7px;display:grid;place-items:center;
+  background:rgba(8,12,20,0.82);border:1px solid rgba(148,163,184,0.28);
+  backdrop-filter:blur(6px);color:#cbd5e1;padding:0;
+  transition:transform .14s,border-color .14s,color .14s,background .14s;
+}
+.save-btn:hover{border-color:rgba(251,113,133,0.6);color:#fda4af}
+.save-btn[aria-pressed="true"]{background:rgba(136,19,55,0.88);border-color:rgba(251,113,133,0.7);color:#ffe4e6}
+.save-btn.pop{transform:scale(1.18)}
+
+.media-bot{
+  position:absolute;left:10px;bottom:9px;right:10px;z-index:2;
+  display:flex;align-items:center;justify-content:space-between;gap:6px;pointer-events:none;
+}
+.meta-chip{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:3px 7px;border-radius:5px;
+  background:rgba(8,12,20,0.82);border:1px solid rgba(148,163,184,0.22);
+  font-family:var(--mono);font-size:10.5px;font-weight:600;color:#e2e8f0;
+  backdrop-filter:blur(6px);
+}
+.meta-chip.bin{color:#6ee7b7;border-color:rgba(16,185,129,0.42)}
+
+.card-body{display:flex;flex-direction:column;flex:1;padding:13px 14px 14px;gap:10px;min-width:0}
+.card-eye{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:11px;font-weight:600;color:var(--text-dim);
+}
+.card-eye .cat-txt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ver-tag{
+  display:inline-flex;align-items:center;gap:3px;color:#34d399;font-size:10.5px;font-weight:700;flex-shrink:0;
+}
+.card-title{
+  margin:0;font-size:14px;line-height:1.38;font-weight:700;color:#f8fafc;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  min-height:2.76em;
+}
+.badges{display:flex;flex-wrap:wrap;gap:5px;min-height:22px}
+.b-pill{
+  padding:2.5px 7px;border-radius:5px;font-size:10.5px;font-weight:700;letter-spacing:0.02em;
+  background:rgba(148,163,184,0.12);border:1px solid rgba(148,163,184,0.2);color:#cbd5e1;
+}
+.b-pill.gold{background:var(--amber-soft);border-color:var(--amber-line);color:#fcd34d}
+.b-pill.em{background:var(--emerald-soft);border-color:var(--emerald-line);color:#6ee7b7}
+.b-pill.sky{background:var(--sky-soft);border-color:var(--sky-line);color:#7dd3fc}
+
+.jp-wrap{min-width:0}
+.jp-toggle{
+  display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;padding:0;
+  font-size:11.5px;font-weight:600;color:var(--sky);
+}
+.jp-toggle:hover{color:#7dd3fc;text-decoration:underline}
+.jp-toggle svg{transition:transform .16s}
+.jp-toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
+.jp-box{
+  display:none;margin-top:6px;padding:8px 9px;border-radius:8px;
+  background:var(--surface-deep);border:1px solid var(--line);
+  font-size:11.5px;line-height:1.45;color:#cbd5e1;word-break:break-word;
+}
+.jp-box.open{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.copy-jp{
+  flex-shrink:0;padding:3px 7px;border-radius:5px;
+  background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.34);
+  font-size:10.5px;font-weight:700;color:#7dd3fc;
+}
+.copy-jp:hover{background:rgba(56,189,248,0.22)}
+
+/* Price Compare */
+.price-box{
+  margin-top:auto;padding:10px 11px;border-radius:10px;
+  background:var(--surface-deep);border:1px solid var(--line);
+}
+.price-row{display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.p-now{display:flex;align-items:baseline;gap:6px;min-width:0}
+.p-usd{font-family:var(--mono);font-size:22px;font-weight:800;line-height:1;color:#f8fafc;letter-spacing:-0.02em}
+.p-jpy{font-family:var(--mono);font-size:11.5px;color:var(--text-dim);white-space:nowrap}
+.p-med{text-align:right;flex-shrink:0}
+.p-med-val{font-family:var(--mono);font-size:11.5px;font-weight:700;color:#94a3b8;white-space:nowrap}
+.p-med-val s{color:#64748b;font-weight:600}
+.p-med-n{font-size:10px;color:var(--text-dim);white-space:nowrap}
+
+.disc-bar{
+  position:relative;height:6px;border-radius:99px;background:rgba(148,163,184,0.16);
+  margin:9px 0 6px;overflow:hidden;
+}
+.disc-bar-fill{
+  position:absolute;inset:0 auto 0 0;border-radius:99px;
+  background:linear-gradient(90deg,#38bdf8,#10b981);
+}
+.disc-bar-gap{
+  position:absolute;inset:0 0 0 auto;background:repeating-linear-gradient(
+    -45deg,rgba(16,185,129,0.28),rgba(16,185,129,0.28) 3px,rgba(16,185,129,0.08) 3px,rgba(16,185,129,0.08) 6px
+  );
+}
+.fee-note{font-size:10.5px;color:var(--text-dim);display:flex;justify-content:space-between;gap:6px}
+.fee-note span.save-usd{color:#34d399;font-family:var(--mono);font-weight:700;white-space:nowrap}
+
+/* Actions */
+.cta-primary{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  height:36px;border-radius:8px;width:100%;
+  background:linear-gradient(135deg,#10b981,#059669);
+  border:1px solid rgba(110,231,183,0.45);
+  color:#042f2e;font-size:12.5px;font-weight:800;letter-spacing:0.01em;
+  transition:filter .15s,transform .12s;
+}
+.cta-primary:hover{filter:brightness(1.08)}
+.cta-sec-row{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.cta-sec{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  height:31px;border-radius:7px;padding:0 6px;
+  background:rgba(148,163,184,0.07);border:1px solid var(--line);
+  font-size:11.5px;font-weight:700;color:#cbd5e1;white-space:nowrap;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.cta-sec:hover{border-color:var(--sky-line);color:#e0f2fe;background:var(--sky-soft)}
+.card-foot-links{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:10.5px;color:var(--text-dim);padding-top:1px;
+}
+.card-foot-links a:hover{color:var(--sky);text-decoration:underline}
+
+/* Skeleton */
+.skel{pointer-events:none}
+.shimmer{
+  background:linear-gradient(90deg,rgba(148,163,184,0.07) 25%,rgba(148,163,184,0.15) 50%,rgba(148,163,184,0.07) 75%);
+  background-size:200% 100%;
+  animation:shim 1.4s infinite linear;
+  border-radius:6px;
+}
+@keyframes shim{0%{background-position:200% 0}100%{background-position:-200% 0}}
+
+/* Empty & Error */
+.state-box{
+  grid-column:1/-1;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:54px 20px;border-radius:var(--radius);
+  background:var(--surface);border:1px dashed var(--line-strong);
+}
+.state-box h3{margin:12px 0 6px;font-size:17px;color:#f8fafc}
+.state-box p{margin:0 0 18px;max-width:460px;font-size:13.5px;color:var(--text-sub);line-height:1.5}
+.state-btn{
+  height:36px;padding:0 16px;border-radius:8px;
+  background:var(--sky-soft);border:1px solid var(--sky-line);
+  color:#bae6fd;font-size:12.5px;font-weight:700;
+}
+.state-btn:hover{background:rgba(56,189,248,0.22)}
+
+/* Monetization & Footer */
+.biz-band{
+  display:grid;grid-template-columns:1.2fr 1fr;gap:16px;
+  padding:24px 0 22px;border-top:1px solid var(--line);
+}
+.biz-card{
+  display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+  padding:18px 20px;border-radius:var(--radius);
+  background:linear-gradient(145deg,rgba(15,22,35,0.96),rgba(10,16,27,0.96));
+  border:1px solid var(--line);
+}
+.biz-tag{
+  display:inline-flex;align-items:center;gap:6px;width:fit-content;
+  font-size:10px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;
+  padding:3px 8px;border-radius:99px;
+}
+.biz-tag.sky{background:var(--sky-soft);border:1px solid var(--sky-line);color:#7dd3fc}
+.biz-tag.gold{background:var(--amber-soft);border:1px solid var(--amber-line);color:#fcd34d}
+.biz-card h3{margin:6px 0 4px;font-size:15.5px;color:#f8fafc}
+.biz-card p{margin:0;font-size:12.5px;line-height:1.5;color:var(--text-sub)}
+.biz-links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.biz-btn{
+  display:inline-flex;align-items:center;gap:6px;height:33px;padding:0 12px;border-radius:8px;
+  font-size:12px;font-weight:700;border:1px solid var(--line-strong);background:var(--surface-deep);color:#e2e8f0;
+  transition:all .15s;
+}
+.biz-btn:hover{border-color:var(--sky);color:#bae6fd;background:var(--sky-soft)}
+.biz-btn.amber{border-color:var(--amber-line);background:var(--amber-soft);color:#fde68a}
+.biz-btn.amber:hover{filter:brightness(1.1)}
+
+.footer{
+  padding:18px 0 38px;border-top:1px solid var(--line);
+  font-size:12px;line-height:1.55;color:var(--text-dim);
+}
+.footer-row{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:20px;flex-wrap:wrap;
+}
+.footer-disc{max-width:780px}
+.footer-disc strong{color:var(--text-sub)}
+.footer-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap;white-space:nowrap}
+.footer-nav a,.footer-nav button{
+  border:0;background:transparent;padding:0;color:var(--text-sub);font-size:12px;font-weight:600;
+}
+.footer-nav a:hover,.footer-nav button:hover{color:var(--sky)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:100;display:none;place-items:center;
+  background:rgba(3,7,18,0.78);backdrop-filter:blur(6px);padding:18px;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  width:100%;max-width:600px;max-height:88vh;overflow-y:auto;
+  background:#0f1623;border:1px solid var(--line-strong);border-radius:16px;
+  padding:22px 24px;box-shadow:0 24px 60px rgba(0,0,0,0.6);
+}
+.modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.modal-head h2{margin:0;font-size:19px;font-weight:800;color:#f8fafc}
+.modal-close{
+  width:32px;height:32px;border-radius:8px;border:1px solid var(--line);
+  background:var(--surface-deep);color:var(--text-sub);display:grid;place-items:center;flex-shrink:0;
+}
+.modal-close:hover{color:#fff;border-color:var(--line-strong)}
+.step-list{display:flex;flex-direction:column;gap:12px;margin:14px 0}
+.step{
+  display:flex;gap:12px;padding:12px 13px;border-radius:11px;
+  background:var(--surface-deep);border:1px solid var(--line);
+}
+.step-num{
+  width:26px;height:26px;border-radius:8px;flex-shrink:0;display:grid;place-items:center;
+  background:var(--emerald-soft);border:1px solid var(--emerald-line);
+  font-family:var(--mono);font-size:12px;font-weight:800;color:#6ee7b7;
+}
+.step h4{margin:0 0 3px;font-size:13.5px;color:#f8fafc}
+.step p{margin:0;font-size:12.5px;line-height:1.48;color:var(--text-sub)}
+.trap-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.trap-chip{
+  padding:2.5px 7px;border-radius:5px;font-size:11px;
+  background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.28);color:#fcd34d;
+}
+.email-row{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 12px;border-radius:10px;background:var(--surface-deep);border:1px solid var(--line);
+  margin:14px 0;
+}
+.email-row code{font-family:var(--mono);font-size:13px;color:#7dd3fc;word-break:break-all}
+
+/* Toast */
+.toast{
+  position:fixed;right:18px;bottom:18px;z-index:120;
+  padding:10px 14px;border-radius:10px;
+  background:#111c2d;border:1px solid var(--emerald-line);
+  color:#ecfdf5;font-size:12.5px;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,0.45);
+  opacity:0;transform:translateY(10px);pointer-events:none;
+  transition:opacity .2s,transform .2s;
+}
+.toast.show{opacity:1;transform:translateY(0)}
+
+/* Responsive */
+@media (max-width:1180px){
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .biz-band{grid-template-columns:1fr}
+  .live-pill{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 12px}
+  .topbar-in{gap:6px;min-height:54px}
+  .brand-group{gap:6px;flex:1 1 auto;min-width:0}
+  .brand{gap:7px}
+  .brand-mark{width:28px;height:28px;border-radius:8px;flex-shrink:0}
+  .brand-mark svg{width:17px;height:17px}
+  .brand-name{font-size:12.5px;letter-spacing:0.05em}
+  .nav-actions{gap:5px}
+  .nav-btn{height:30px;padding:0 8px;font-size:11px;gap:4px}
+  .nav-btn .hide-xs{display:none}
+  .nav-btn.hide-xs-btn{display:none}
+  .hero{padding:18px 0 14px}
+  .hero h1{font-size:23px}
+  .hero p{font-size:13.5px}
+  .kpi{padding:12px}
+  .kpi-val{font-size:20px}
+  .kpi-sub{font-size:10.5px;white-space:normal;overflow:visible;text-overflow:clip}
+  .grid{grid-template-columns:1fr;gap:14px}
+  .filter-bar{padding:8px;gap:8px}
+  .search-box{flex:1 1 100%}
+  .sel{flex:1 1 calc(50% - 4px);min-width:0}
+  .disc-group{width:100%;justify-content:space-between}
+  .disc-btn{flex:1;padding:0 6px}
+  .bin-switch{width:100%;justify-content:space-between}
+  .modal{padding:18px 16px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand-group">
+      <a class="brand" href="#top" id="brandHome" aria-label="JP Vault Radar Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2.5 20 6v5.8c0 4.9-3.4 8.5-8 9.7-4.6-1.2-8-4.8-8-9.7V6l8-3.5Z" stroke="#10b981" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="12" cy="11.5" r="4.2" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.4 2"/>
+            <path d="M12 11.5 14.9 8.7" stroke="#6ee7b7" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="12" cy="11.5" r="1.4" fill="#10b981"/>
+          </svg>
+        </span>
+        <span class="brand-name">JP VAULT <span>RADAR</span></span>
+      </a>
+      <span class="live-pill" title="Automated GitHub Actions scan every 6 hours">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        AUTO-REFRESHED EVERY 6H
+      </span>
+    </div>
+
+    <nav class="nav-actions" aria-label="Utility navigation">
+      <button type="button" class="nav-btn" id="btnSavedNav" aria-label="View saved watchlist">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+        <span class="hide-xs">Saved</span>
+        <span class="cnt" id="navSavedCount">0</span>
+      </button>
+      <button type="button" class="nav-btn" id="btnHowFilters" aria-label="How It Filters">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span class="hide-xs">How It Filters</span>
+      </button>
+      <a class="nav-btn" href="./feed.xml" target="_blank" rel="noopener" title="RSS 2.0 Deal Feed" aria-label="RSS Feed">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5" fill="currentColor"/></svg>
+        <span class="hide-xs">RSS</span>
+      </a>
+      <a class="nav-btn hide-xs-btn" href="./data/deals.json" target="_blank" rel="noopener" title="Raw JSON Feed">
+        <span>JSON</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-head">
+        <div class="eyebrow">
+          <span>QUANT COLLECTIBLES TERMINAL</span>
+          <span class="eyebrow-sep">/</span>
+          <span id="eyebrowStats">Yahoo! Auctions JP &amp; PayPay Flea</span>
+        </div>
+        <h1>Undervalued Japan Finds, Filtered Against Junk &amp; Empty Boxes.</h1>
+        <p>Live listings benchmarked against recent Japanese sold (<em>rakusatsu</em>) medians — broken gear, empty boxes, re-shrink scams, and stray parts are stripped automatically before you ever see them.</p>
+      </div>
+
+      <div class="kpi-grid" aria-label="Market snapshot metrics">
+        <div class="kpi k-emerald">
+          <div class="kpi-label">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+            Live Verified Deals
+          </div>
+          <div class="kpi-val c-emerald" id="kpiTotal">--</div>
+          <div class="kpi-sub" id="kpiScannedSub">Scanning live listings...</div>
+        </div>
+        <div class="kpi k-amber">
+          <div class="kpi-label">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="M12 8v4m0 4h.01"/></svg>
+            Junk / Scam Traps Blocked
+          </div>
+          <div class="kpi-val c-amber" id="kpiBlocked">--</div>
+          <div class="kpi-sub">Empty boxes, junk, parts &amp; fakes</div>
+        </div>
+        <div class="kpi k-emerald">
+          <div class="kpi-label">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.2"><path d="m3 17 6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+            Avg Below JP Sold Median
+          </div>
+          <div class="kpi-val c-emerald" id="kpiAvgDisc">--</div>
+          <div class="kpi-sub" id="kpiCompsSub">Benchmarked on real sold comps</div>
+        </div>
+        <div class="kpi k-sky">
+          <div class="kpi-label">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Live USD / JPY Rate
+          </div>
+          <div class="kpi-val c-sky" id="kpiFx">--</div>
+          <div class="kpi-sub" id="kpiUpdated">Loading timestamp...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap controls" aria-label="Filters and sorting">
+    <div class="cat-tabs" id="catTabs" role="tablist" aria-label="Category tabs"></div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <svg class="s-ico" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="searchInput" type="search" placeholder="Search model, English title, or 日本語..." autocomplete="off" aria-label="Search deals">
+        <button type="button" class="clear-q" id="clearSearch" aria-label="Clear search">&times;</button>
+      </div>
+
+      <select id="sourceSelect" class="sel" aria-label="Filter by marketplace source">
+        <option value="all">All Sources</option>
+        <option value="yahoo_auctions">Yahoo! Auctions</option>
+        <option value="paypay_fleamarket">PayPay Flea</option>
+      </select>
+
+      <div class="disc-group" role="group" aria-label="Minimum discount filter">
+        <button type="button" class="disc-btn active" data-disc="0">All</button>
+        <button type="button" class="disc-btn" data-disc="10">10%+ Off</button>
+        <button type="button" class="disc-btn" data-disc="20">20%+ Off</button>
+        <button type="button" class="disc-btn" data-disc="30">30%+ Off</button>
+      </div>
+
+      <button type="button" class="bin-switch" id="binToggle" aria-pressed="false">
+        <span>Buy It Now Only</span>
+        <span class="sw-track" aria-hidden="true"><span class="sw-thumb"></span></span>
+      </button>
+
+      <select id="sortSelect" class="sel" aria-label="Sort deals">
+        <option value="discount">Biggest Discount %</option>
+        <option value="price_asc">Lowest Price (USD)</option>
+        <option value="ending">Ending Soonest</option>
+        <option value="popularity">Most Bids / Likes</option>
+      </select>
+    </div>
+
+    <div class="results-meta">
+      <span id="resultsCount">Loading verified Japan listings...</span>
+      <button type="button" class="reset-link" id="resetFilters" hidden>Reset all filters</button>
+    </div>
+  </section>
+
+  <section class="wrap" aria-label="Verified undervalued deals">
+    <div class="grid" id="dealsGrid"></div>
+  </section>
+
+  <section class="wrap">
+    <div class="biz-band">
+      <div class="biz-card">
+        <div>
+          <span class="biz-tag sky">Data API &amp; Automation</span>
+          <h3>Building arbitrage bots, spreadsheets, or alerts?</h3>
+          <p>Pull structured Yahoo! Auctions JP &amp; sold-comp datasets programmatically with our maintained Apify actor — built for collectors, TCG shops, and cross-border resellers.</p>
+        </div>
+        <div class="biz-links">
+          <a class="biz-btn" id="linkApifyActor" href="https://apify.com/safeagent-labs/yahoo-auctions-japan-scraper" target="_blank" rel="noopener noreferrer">
+            yahoo-auctions-japan-scraper ↗
+          </a>
+          <a class="biz-btn" id="linkApifyStore" href="https://apify.com/safeagent-labs" target="_blank" rel="noopener noreferrer">
+            safeagent-labs Store ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="biz-card">
+        <div>
+          <span class="biz-tag gold">Monthly Sponsorship</span>
+          <h3>Reach high-intent Japan buyers directly</h3>
+          <p>Monthly featured placement for proxy services, grading labs, vintage camera shops, and JDM watch dealers. Zero intrusive popups or banner clutter.</p>
+        </div>
+        <div class="biz-links">
+          <button type="button" class="biz-btn amber" id="btnSponsor">
+            Sponsor This Radar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-row">
+        <div class="footer-disc">
+          <p style="margin:0 0 6px" id="affiliateDisclosure">
+            <strong>Affiliate Disclosure:</strong> Outbound proxy and marketplace buttons link directly to Buyee, ZenMarket, FromJapan, and eBay sold comps; if affiliate parameters are active, this site may earn a small commission at zero extra cost to you.
+          </p>
+          <p style="margin:0">
+            Prices in JPY converted at live ECB/Frankfurter rate; always check seller photos &amp; proxy inspection before purchase.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <a href="./feed.xml" target="_blank" rel="noopener">RSS Feed</a>
+          <a href="./data/deals.json" target="_blank" rel="noopener">JSON Data</a>
+          <button type="button" id="footerHowBtn">How It Filters</button>
+          <span class="mono" id="footerGenTime">Updated --</span>
+        </div>
+      </div>
+    </footer>
+  </section>
+</main>
+
+<!-- How It Filters Modal -->
+<div class="modal-backdrop" id="modalFilter" role="dialog" aria-modal="true" aria-labelledby="modalFilterTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <h2 id="modalFilterTitle">How JP Vault Radar Filters Traps</h2>
+      </div>
+      <button type="button" class="modal-close" data-close="modalFilter" aria-label="Close modal">&times;</button>
+    </div>
+    <p style="margin:0 0 10px;font-size:13px;color:var(--text-sub);line-height:1.5">
+      Japanese secondhand listings frequently bury critical warnings like <em>empty box only</em> or <em>junk/broken</em> inside Japanese titles. Every listing passes a 3-stage automated shield before appearing here.
+    </p>
+    <div class="step-list">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Dual-Source Live Scan + Sold Medians</h4>
+          <p>Tracks both active listings and completed Japanese sales (<em>rakusatsu</em>) across Yahoo! Auctions JP and PayPay Flea Market. Each deal requires reliable historical sold samples before calculating its discount.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Category-Specific Trap &amp; Keyword Shield</h4>
+          <p>Automatically rejects <strong id="modalBlockedCount" style="color:#fbbf24">--</strong> suspect listings matching high-risk Japanese terms and category price floors:</p>
+          <div class="trap-chips">
+            <span class="trap-chip">ジャンク / Junk</span>
+            <span class="trap-chip">空箱 / Empty Box</span>
+            <span class="trap-chip">説明書のみ / Manual Only</span>
+            <span class="trap-chip">再シュリンク / Resealed</span>
+            <span class="trap-chip">ベルトのみ / Strap Only</span>
+            <span class="trap-chip">ソフトのみ / Game Only</span>
+            <span class="trap-chip">部品 / Parts</span>
+            <span class="trap-chip">海外版 / Non-JP</span>
+          </div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Outlier Protection &amp; Live FX Conversion</h4>
+          <p>Strips statistical IQR outliers from sold medians and discards implausibly cheap listings (likely mislabeled shells or lures). All JPY values convert at the latest ECB/Frankfurter rate, with estimated proxy fees disclosed upfront.</p>
+        </div>
+      </div>
+    </div>
+    <p style="margin:0;font-size:11.5px;color:var(--text-dim);line-height:1.45">
+      Note: Automated filtering sharply reduces risk but cannot replace reading the seller description, inspecting photos, and selecting proxy verification before bidding.
+    </p>
+  </div>
+</div>
+
+<!-- Sponsor Modal -->
+<div class="modal-backdrop" id="modalSponsor" role="dialog" aria-modal="true" aria-labelledby="modalSponsorTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <h2 id="modalSponsorTitle">Sponsor JP Vault Radar</h2>
+      <button type="button" class="modal-close" data-close="modalSponsor" aria-label="Close modal">&times;</button>
+    </div>
+    <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-sub);line-height:1.55">
+      Put your proxy service, grading service, vintage camera store, TCG shop, or JDM watch business in front of high-intent overseas buyers checking JP Vault Radar daily.
+    </p>
+    <div class="step-list">
+      <div class="step">
+        <div class="step-num">A</div>
+        <div>
+          <h4>Top-Slot Featured Placement</h4>
+          <p>Clean, native sponsor card integrated above the fold with zero popups, zero tracking scripts, and clear "Sponsored" labeling.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">B</div>
+        <div>
+          <h4>Category-Targeted Deal Feeds</h4>
+          <p>Optional placement on Vintage Cameras, Pokémon &amp; TCG, JDM Watches, or Retro Consoles &amp; Audio plus RSS/JSON partner notes.</p>
+        </div>
+      </div>
+    </div>
+    <div class="email-row">
+      <code id="sponsorEmailText">sponsor@example.com</code>
+      <button type="button" class="copy-jp" id="copySponsorBtn">Copy Email</button>
+    </div>
+    <a class="cta-primary" id="sponsorMailto" href="mailto:sponsor@example.com?subject=Sponsor%20JP%20Vault%20Radar">
+      Email for Monthly Availability ↗
+    </a>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+
+  const STORAGE_KEY = 'jp_vault_radar_saved_v1';
+  const CAT_ORDER = [
+    { key: 'all', label: 'All' },
+    { key: 'cameras', label: 'Vintage Cameras' },
+    { key: 'tcg', label: 'Pokémon & TCG' },
+    { key: 'watches', label: 'JDM Watches' },
+    { key: 'retro', label: 'Retro Consoles & Audio' },
+    { key: 'saved', label: 'Saved Watchlist' }
+  ];
+
+  const state = {
+    data: null,
+    deals: [],
+    category: 'all',
+    search: '',
+    source: 'all',
+    minDisc: 0,
+    buyItNowOnly: false,
+    sort: 'discount',
+    savedIds: loadSaved(),
+    expandedJp: new Set()
+  };
+
+  const $ = (id) => document.getElementById(id);
+
+  function loadSaved() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(arr) ? arr.filter(x => typeof x === 'string') : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function persistSaved() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify([...state.savedIds]));
+    } catch { /* ignore quota issues */ }
+  }
+
+  function esc(val) {
+    return String(val ?? '').replace(/[&<>"']/g, (ch) => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[ch]));
+  }
+
+  function safeUrl(raw) {
+    if (!raw || typeof raw !== 'string') return '';
+    try {
+      const u = new URL(raw, location.href);
+      return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '';
+    } catch {
+      return '';
+    }
+  }
+
+  function fmtUsd(n, forceCents = false) {
+    const num = Number(n);
+    if (!Number.isFinite(num)) return '$--';
+    if (forceCents || num < 10) {
+      return '$' + num.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    }
+    return '$' + Math.round(num).toLocaleString('en-US');
+  }
+
+  function fmtJpy(n) {
+    const num = Number(n);
+    if (!Number.isFinite(num)) return '¥--';
+    return '¥' + Math.round(num).toLocaleString('en-US');
+  }
+
+  function fmtTimeLeft(iso) {
+    if (!iso) return '';
+    const diff = Date.parse(iso) - Date.now();
+    if (!Number.isFinite(diff) || diff <= 0) return 'Ending';
+    const mins = Math.floor(diff / 60000);
+    if (mins < 60) return `${mins}m left`;
+    const hrs = Math.floor(mins / 60);
+    if (hrs < 48) return `${hrs}h ${mins % 60}m`;
+    const days = Math.floor(hrs / 24);
+    return `${days}d ${hrs % 24}h`;
+  }
+
+  function fmtTimestamp(iso) {
+    if (!iso) return 'Pending update';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return 'Updated recently';
+    const utc = d.toISOString().slice(11, 16) + ' UTC';
+    const jstDate = new Date(d.getTime() + 9 * 3600000);
+    const jst = jstDate.toISOString().slice(11, 16) + ' JST';
+    return `${d.toISOString().slice(5, 10)} · ${utc} / ${jst}`;
+  }
+
+  function categorySvg(cat) {
+    const s = 'stroke="#475569" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"';
+    if (cat === 'cameras') return `<svg width="46" height="46" viewBox="0 0 24 24" ${s}><path d="M4 7h3l2-2h6l2 2h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="3.5"/></svg>`;
+    if (cat === 'tcg') return `<svg width="46" height="46" viewBox="0 0 24 24" ${s}><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8.5 7h7M8.5 14h7M8.5 17h4"/></svg>`;
+    if (cat === 'watches') return `<svg width="46" height="46" viewBox="0 0 24 24" ${s}><circle cx="12" cy="12" r="6"/><path d="M12 9v3l2 1.5M9 3h6M9 21h6"/></svg>`;
+    return `<svg width="46" height="46" viewBox="0 0 24 24" ${s}><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M8 12h4m-2-2v4m6.5-1.5h.01m2-2h.01"/></svg>`;
+  }
+
+  function badgeClass(label) {
+    const t = String(label || '').toLowerCase();
+    if (/mint|psa\s*10|bgs|rare|sealed|shrink|limited|unused|gem/.test(t)) return 'gold';
+    if (/tested|working|boxed|verified|complete|excellent/.test(t)) return 'em';
+    if (/buy it now|fixed|free.*ship/.test(t)) return 'sky';
+    return '';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  function renderSkeletons() {
+    let html = '';
+    for (let i = 0; i < 8; i++) {
+      html += `<article class="card skel" aria-hidden="true">
+        <div class="media shimmer" style="border-radius:0"></div>
+        <div class="card-body">
+          <div class="shimmer" style="height:12px;width:48%"></div>
+          <div class="shimmer" style="height:15px;width:94%"></div>
+          <div class="shimmer" style="height:15px;width:72%"></div>
+          <div style="display:flex;gap:6px"><div class="shimmer" style="height:20px;width:58px"></div><div class="shimmer" style="height:20px;width:72px"></div></div>
+          <div class="shimmer" style="height:68px;width:100%;border-radius:10px;margin-top:auto"></div>
+          <div class="shimmer" style="height:36px;width:100%;border-radius:8px"></div>
+        </div>
+      </article>`;
+    }
+    $('dealsGrid').innerHTML = html;
+  }
+
+  function renderHeaderAndKpis() {
+    const d = state.data || {};
+    const st = d.stats || {};
+    const aff = d.affiliates || {};
+    const total = Number.isFinite(st.totalDeals) ? st.totalDeals : state.deals.length;
+    const raw = Number(st.totalScannedRaw) || 0;
+    const blocked = Number(st.filteredTraps) || 0;
+    const comps = Number(st.soldCompsAnalyzed) || 0;
+    const avgDisc = Number(st.avgDiscountPct);
+
+    $('kpiTotal').textContent = total.toLocaleString('en-US');
+    $('kpiScannedSub').textContent = raw > 0 ? `of ${raw.toLocaleString('en-US')} raw listings scanned` : 'Live verified inventory';
+    $('kpiBlocked').textContent = blocked.toLocaleString('en-US');
+    $('modalBlockedCount').textContent = blocked > 0 ? blocked.toLocaleString('en-US') : '100+';
+    $('kpiAvgDisc').textContent = Number.isFinite(avgDisc) ? `-${avgDisc.toFixed(1)}%` : '--';
+    $('kpiCompsSub').textContent = comps > 0 ? `Across ${comps.toLocaleString('en-US')} sold comps` : 'Real JP rakusatsu medians';
+
+    const fx = Number(d.fxUsdJpy);
+    $('kpiFx').textContent = Number.isFinite(fx) ? `¥${fx.toFixed(2)}` : '--';
+    const tsLabel = fmtTimestamp(d.generatedAt);
+    $('kpiUpdated').textContent = `${tsLabel}${d.fxSource ? ' · ' + d.fxSource : ''}`;
+    $('footerGenTime').textContent = `Updated ${tsLabel}`;
+    if (raw > 0 || comps > 0) {
+      $('eyebrowStats').textContent = `${raw.toLocaleString('en-US')} Scanned · ${comps.toLocaleString('en-US')} Sold Comps`;
+    }
+
+    // Affiliates & sponsor
+    const actorUrl = safeUrl(aff.apifyActorUrl) || 'https://apify.com/safeagent-labs/yahoo-auctions-japan-scraper';
+    const storeUrl = safeUrl(aff.apifyStoreUrl) || 'https://apify.com/safeagent-labs';
+    $('linkApifyActor').href = actorUrl;
+    $('linkApifyStore').href = storeUrl;
+
+    const email = (typeof aff.sponsorEmail === 'string' && aff.sponsorEmail.includes('@'))
+      ? aff.sponsorEmail : 'sponsor@example.com';
+    $('sponsorEmailText').textContent = email;
+    $('sponsorMailto').href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent('Sponsor JP Vault Radar')}`;
+
+    const anyAff = Boolean(aff.buyeeEnabled || aff.zenmarketEnabled || aff.epnEnabled);
+    $('affiliateDisclosure').innerHTML = anyAff
+      ? '<strong>Affiliate Disclosure:</strong> Some outbound proxy and eBay links are affiliate links — we may earn a small commission at zero extra cost to you, keeping this radar free and updated every 6 hours.'
+      : '<strong>Affiliate Disclosure:</strong> Outbound links go directly to Buyee, ZenMarket, FromJapan, and eBay sold comps (no active affiliate tracking on current feed). Future releases may include disclosed partner IDs at no extra cost to buyers.';
+  }
+
+  function getCategoryCounts() {
+    const counts = { all: state.deals.length, saved: 0, cameras: 0, tcg: 0, watches: 0, retro: 0 };
+    for (const item of state.deals) {
+      if (item.category && counts[item.category] !== undefined) counts[item.category]++;
+      else if (item.category) counts[item.category] = (counts[item.category] || 0) + 1;
+      if (state.savedIds.has(item.id)) counts.saved++;
+    }
+    return counts;
+  }
+
+  function renderTabs() {
+    const counts = getCategoryCounts();
+    $('navSavedCount').textContent = String(counts.saved);
+    $('btnSavedNav').classList.toggle('saved-active', state.category === 'saved');
+
+    const tabsEl = $('catTabs');
+    tabsEl.innerHTML = CAT_ORDER.map(tab => {
+      const active = state.category === tab.key;
+      const cls = `tab${tab.key === 'saved' ? ' tab-saved' : ''}${active ? ' active' : ''}`;
+      const cnt = counts[tab.key] ?? 0;
+      const label = (tab.key !== 'all' && tab.key !== 'saved' && state.data?.stats?.categories?.[tab.key]?.label)
+        ? state.data.stats.categories[tab.key].label : tab.label;
+      const heart = tab.key === 'saved'
+        ? `<svg width="12" height="12" viewBox="0 0 24 24" fill="${active ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>`
+        : '';
+      return `<button type="button" role="tab" aria-selected="${active}" class="${cls}" data-cat="${esc(tab.key)}">${heart}<span>${esc(label)}</span><span class="tab-badge">${cnt}</span></button>`;
+    }).join('');
+  }
+
+  function getFilteredDeals() {
+    const q = state.search.trim().toLowerCase();
+    let list = state.deals.filter(item => {
+      if (state.category === 'saved') {
+        if (!state.savedIds.has(item.id)) return false;
+      } else if (state.category !== 'all' && item.category !== state.category) {
+        return false;
+      }
+      if (state.source !== 'all') {
+        const src = String(item.source || '').toLowerCase();
+        if (state.source === 'yahoo_auctions' && !src.includes('yahoo')) return false;
+        if (state.source === 'paypay_fleamarket' && !src.includes('paypay')) return false;
+      }
+      if (state.minDisc > 0 && Number(item.discountPct || 0) < state.minDisc) return false;
+      if (state.buyItNowOnly && !item.isBuyItNow) return false;
+      if (q) {
+        const hay = `${item.titleEn || ''} ${item.model || ''} ${item.titleJa || ''} ${item.categoryLabel || ''}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    list.sort((a, b) => {
+      if (state.sort === 'price_asc') return (Number(a.priceUsd) || 1e9) - (Number(b.priceUsd) || 1e9);
+      if (state.sort === 'ending') {
+        const ta = a.endTime ? Date.parse(a.endTime) : Number.MAX_SAFE_INTEGER;
+        const tb = b.endTime ? Date.parse(b.endTime) : Number.MAX_SAFE_INTEGER;
+        return ta - tb;
+      }
+      if (state.sort === 'popularity') {
+        const pa = (Number(a.bidCount) || 0) * 2 + (Number(a.likeCount) || 0);
+        const pb = (Number(b.bidCount) || 0) * 2 + (Number(b.likeCount) || 0);
+        return pb - pa;
+      }
+      return (Number(b.discountPct) || 0) - (Number(a.discountPct) || 0);
+    });
+    return list;
+  }
+
+  function hasActiveFilters() {
+    return state.category !== 'all' || state.search.trim() !== '' || state.source !== 'all' || state.minDisc > 0 || state.buyItNowOnly;
+  }
+
+  function renderDeals() {
+    renderTabs();
+    const list = getFilteredDeals();
+    const total = state.deals.length;
+    $('resetFilters').hidden = !hasActiveFilters();
+    $('resultsCount').textContent = state.category === 'saved'
+      ? `Showing ${list.length} saved item${list.length === 1 ? '' : 's'}`
+      : `Showing ${list.length} of ${total} verified deal${total === 1 ? '' : 's'}`;
+
+    if (list.length === 0) {
+      if (state.category === 'saved') {
+        $('dealsGrid').innerHTML = `<div class="state-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fb7185" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          <h3>Your watchlist is empty</h3>
+          <p>Tap the heart icon on any deal to bookmark it locally in your browser while you compare photos and proxy fees.</p>
+          <button type="button" class="state-btn" id="emptyResetBtn">Browse All Deals</button>
+        </div>`;
+      } else {
+        $('dealsGrid').innerHTML = `<div class="state-box">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <h3>No matching verified deals</h3>
+          <p>Try loosening the minimum discount threshold, turning off Buy It Now Only, or clearing your search query.</p>
+          <button type="button" class="state-btn" id="emptyResetBtn">Reset Filters</button>
+        </div>`;
+      }
+      const btn = $('emptyResetBtn');
+      if (btn) btn.addEventListener('click', resetAllFilters);
+      return;
+    }
+
+    const html = list.map(deal => {
+      const id = String(deal.id || '');
+      const saved = state.savedIds.has(id);
+      const disc = Math.max(0, Number(deal.discountPct) || 0);
+      const isHot = disc >= 30;
+      const isPayPay = String(deal.source || '').toLowerCase().includes('paypay');
+      const srcTag = isPayPay ? 'PAYPAY' : 'YAHOO JP';
+      const img = safeUrl(deal.imageUrl);
+      const links = deal.links || {};
+      const buyeeUrl = safeUrl(links.buyee);
+      const zenUrl = safeUrl(links.zenmarket);
+      const ebayUrl = safeUrl(links.ebayComps);
+      const sourceUrl = safeUrl(links.source);
+      const fromJapanUrl = safeUrl(links.fromJapan);
+
+      const medUsd = Number(deal.soldMedianUsd) || 0;
+      const priceUsd = Number(deal.priceUsd) || 0;
+      const saveUsd = medUsd > priceUsd ? medUsd - priceUsd : 0;
+      const barPct = medUsd > 0 ? Math.max(12, Math.min(96, (priceUsd / medUsd) * 100)) : 75;
+      const feeUsd = Number.isFinite(Number(deal.estProxyFeeUsd)) ? Number(deal.estProxyFeeUsd) : 12;
+
+      const timeLeft = deal.isBuyItNow ? '' : fmtTimeLeft(deal.endTime);
+      const bids = Number(deal.bidCount) || 0;
+      const likes = Number(deal.likeCount) || 0;
+      let botLeftChip = '';
+      if (deal.isBuyItNow) {
+        botLeftChip = `<span class="meta-chip bin">BUY IT NOW</span>`;
+      } else if (bids > 0) {
+        botLeftChip = `<span class="meta-chip">${bids} bid${bids === 1 ? '' : 's'}</span>`;
+      } else if (likes > 0) {
+        botLeftChip = `<span class="meta-chip">♥ ${likes}</span>`;
+      }
+      const botRightChip = timeLeft
+        ? `<span class="meta-chip">${esc(timeLeft)}</span>`
+        : (isPayPay && likes > 0 ? `<span class="meta-chip">♥ ${likes}</span>` : '');
+
+      const badges = (Array.isArray(deal.conditionBadges) ? deal.conditionBadges : []).slice(0, 4)
+        .map(b => `<span class="b-pill ${badgeClass(b)}">${esc(b)}</span>`).join('');
+
+      const jpOpen = state.expandedJp.has(id);
+      const jpSection = deal.titleJa ? `
+        <div class="jp-wrap">
+          <button type="button" class="jp-toggle" data-jp-toggle="${esc(id)}" aria-expanded="${jpOpen}">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+            <span>${jpOpen ? 'Hide JP title' : 'View JP title'}</span>
+          </button>
+          <div class="jp-box${jpOpen ? ' open' : ''}" data-jp-box="${esc(id)}">
+            <span>${esc(deal.titleJa)}</span>
+            <button type="button" class="copy-jp" data-copy-text="${esc(deal.titleJa)}">Copy</button>
+          </div>
+        </div>` : '';
+
+      const primaryBtn = buyeeUrl
+        ? `<a class="cta-primary" href="${esc(buyeeUrl)}" target="_blank" rel="noopener noreferrer sponsored">Buy on Buyee ↗</a>`
+        : (sourceUrl ? `<a class="cta-primary" href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">View Listing ↗</a>` : '');
+
+      const secButtons = [
+        zenUrl ? `<a class="cta-sec" href="${esc(zenUrl)}" target="_blank" rel="noopener noreferrer sponsored">ZenMarket</a>` : '',
+        ebayUrl ? `<a class="cta-sec" href="${esc(ebayUrl)}" target="_blank" rel="noopener noreferrer sponsored">eBay Comps</a>` : ''
+      ].filter(Boolean).join('');
+
+      return `<article class="card${isHot ? ' hot-deal' : ''}" data-id="${esc(id)}">
+        <div class="media" data-cat="${esc(deal.category || 'retro')}">
+          ${img
+            ? `<img src="${esc(img)}" alt="${esc(deal.titleEn || deal.model || 'Japan listing')}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
+            : `<div class="media-fallback"><div>${categorySvg(deal.category)}<div class="fb-lbl">${esc(deal.categoryLabel || 'No Photo')}</div></div></div>`
+          }
+          <span class="badge-disc${isHot ? ' deep' : ''}" title="${esc(disc.toFixed(1))}% below JP sold median">-${Math.round(disc)}%</span>
+          <div class="media-top-r">
+            <span class="src-pill${isPayPay ? ' pp' : ''}">${srcTag}</span>
+            <button type="button" class="save-btn" data-save="${esc(id)}" aria-pressed="${saved}" aria-label="${saved ? 'Remove from watchlist' : 'Save to watchlist'}" title="${saved ? 'Saved' : 'Save to watchlist'}">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="${saved ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.1"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+            </button>
+          </div>
+          ${(botLeftChip || botRightChip) ? `<div class="media-bot">${botLeftChip || '<span></span>'}${botRightChip}</div>` : ''}
+        </div>
+
+        <div class="card-body">
+          <div class="card-eye">
+            <span class="cat-txt">${esc(deal.categoryLabel || deal.category || 'Collectible')}${deal.model ? ' · ' + esc(deal.model) : ''}</span>
+            ${deal.safetyVerified !== false ? `<span class="ver-tag" title="Passed empty-box, junk &amp; outlier filter"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>Safe</span>` : ''}
+          </div>
+
+          <h2 class="card-title" title="${esc(deal.titleEn)}">${esc(deal.titleEn || deal.model || deal.titleJa)}</h2>
+
+          ${badges ? `<div class="badges">${badges}</div>` : ''}
+          ${jpSection}
+
+          <div class="price-box">
+            <div class="price-row">
+              <div class="p-now">
+                <span class="p-usd" title="Exact: ${esc(fmtUsd(priceUsd, true))}">${fmtUsd(priceUsd)}</span>
+                <span class="p-jpy">${fmtJpy(deal.priceJpy)}</span>
+              </div>
+              <div class="p-med">
+                <div class="p-med-val">JP Median <s>${fmtUsd(medUsd)}</s></div>
+                <div class="p-med-n">${Number(deal.soldSampleCount) || 0} sold comps</div>
+              </div>
+            </div>
+            <div class="disc-bar" title="Listing price vs. Japanese sold median">
+              <div class="disc-bar-fill" style="width:${barPct.toFixed(1)}%"></div>
+              <div class="disc-bar-gap" style="width:${(100 - barPct).toFixed(1)}%"></div>
+            </div>
+            <div class="fee-note">
+              <span title="Estimated proxy fee before international shipping">Est. +$${Math.round(feeUsd)} proxy fee (excl. ship)</span>
+              ${saveUsd >= 1 ? `<span class="save-usd">Save ~${fmtUsd(saveUsd)}</span>` : ''}
+            </div>
+          </div>
+
+          ${primaryBtn}
+          ${secButtons ? `<div class="cta-sec-row">${secButtons}</div>` : ''}
+          <div class="card-foot-links">
+            ${sourceUrl ? `<a href="${esc(sourceUrl)}" target="_blank" rel="noopener noreferrer">Original listing ↗</a>` : '<span></span>'}
+            ${fromJapanUrl ? `<a href="${esc(fromJapanUrl)}" target="_blank" rel="noopener noreferrer sponsored">FromJapan ↗</a>` : '<span></span>'}
+          </div>
+        </div>
+      </article>`;
+    }).join('');
+
+    const grid = $('dealsGrid');
+    grid.innerHTML = html;
+
+    // Attach image error fallback safely without inline handlers
+    grid.querySelectorAll('.media img').forEach(imgEl => {
+      imgEl.addEventListener('error', () => {
+        const media = imgEl.parentElement;
+        if (!media) return;
+        const cat = media.getAttribute('data-cat') || 'retro';
+        const fb = document.createElement('div');
+        fb.className = 'media-fallback';
+        fb.innerHTML = `<div>${categorySvg(cat)}<div class="fb-lbl">Image Unavailable</div></div>`;
+        imgEl.replaceWith(fb);
+      }, { once: true });
+    });
+  }
+
+  function resetAllFilters() {
+    state.category = 'all';
+    state.search = '';
+    state.source = 'all';
+    state.minDisc = 0;
+    state.buyItNowOnly = false;
+    state.sort = 'discount';
+    $('searchInput').value = '';
+    $('clearSearch').classList.remove('show');
+    $('sourceSelect').value = 'all';
+    $('sortSelect').value = 'discount';
+    $('binToggle').setAttribute('aria-pressed', 'false');
+    document.querySelectorAll('.disc-btn').forEach(b => b.classList.toggle('active', b.dataset.disc === '0'));
+    renderDeals();
+  }
+
+  function openModal(id) {
+    const m = $(id);
+    if (!m) return;
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(id) {
+    const m = $(id);
+    if (!m) return;
+    m.classList.remove('open');
+    if (!document.querySelector('.modal-backdrop.open')) {
+      document.body.style.overflow = '';
+    }
+  }
+
+  async function copyText(txt, okMsg) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(txt);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      showToast(okMsg);
+    } catch {
+      showToast('Copy failed — please select manually');
+    }
+  }
+
+  async function loadDeals() {
+    renderSkeletons();
+    try {
+      const res = await fetch(`./data/deals.json?v=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      if (!json || typeof json !== 'object' || !Array.isArray(json.deals)) {
+        throw new Error('Unexpected JSON structure');
+      }
+      state.data = json;
+      state.deals = json.deals;
+      renderHeaderAndKpis();
+      renderDeals();
+    } catch (err) {
+      renderHeaderAndKpis();
+      renderTabs();
+      $('resultsCount').textContent = 'Feed temporarily unavailable';
+      $('dealsGrid').innerHTML = `<div class="state-box">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="1.6"><path d="M12 9v4m0 4h.01M10.3 3.9 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        <h3>Couldn't load live deals feed</h3>
+        <p>${esc(err.message || 'Network error')}. Make sure <code>docs/data/deals.json</code> is present and served over HTTP/HTTPS.</p>
+        <button type="button" class="state-btn" id="retryLoadBtn">Retry Fetch</button>
+      </div>`;
+      const retry = $('retryLoadBtn');
+      if (retry) retry.addEventListener('click', loadDeals);
+    }
+  }
+
+  // Event bindings
+  $('catTabs').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-cat]');
+    if (!btn) return;
+    state.category = btn.dataset.cat;
+    renderDeals();
+  });
+
+  $('btnSavedNav').addEventListener('click', () => {
+    state.category = state.category === 'saved' ? 'all' : 'saved';
+    renderDeals();
+    $('catTabs').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+
+  $('brandHome').addEventListener('click', (e) => {
+    e.preventDefault();
+    resetAllFilters();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  $('searchInput').addEventListener('input', (e) => {
+    state.search = e.target.value;
+    $('clearSearch').classList.toggle('show', state.search.length > 0);
+    renderDeals();
+  });
+
+  $('clearSearch').addEventListener('click', () => {
+    state.search = '';
+    $('searchInput').value = '';
+    $('clearSearch').classList.remove('show');
+    $('searchInput').focus();
+    renderDeals();
+  });
+
+  $('sourceSelect').addEventListener('change', (e) => {
+    state.source = e.target.value;
+    renderDeals();
+  });
+
+  $('sortSelect').addEventListener('change', (e) => {
+    state.sort = e.target.value;
+    renderDeals();
+  });
+
+  document.querySelectorAll('.disc-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.minDisc = Number(btn.dataset.disc) || 0;
+      document.querySelectorAll('.disc-btn').forEach(b => b.classList.toggle('active', b === btn));
+      renderDeals();
+    });
+  });
+
+  $('binToggle').addEventListener('click', () => {
+    state.buyItNowOnly = !state.buyItNowOnly;
+    $('binToggle').setAttribute('aria-pressed', String(state.buyItNowOnly));
+    renderDeals();
+  });
+
+  $('resetFilters').addEventListener('click', resetAllFilters);
+
+  $('dealsGrid').addEventListener('click', (e) => {
+    const saveBtn = e.target.closest('[data-save]');
+    if (saveBtn) {
+      const id = saveBtn.dataset.save;
+      const nowSaved = !state.savedIds.has(id);
+      if (nowSaved) state.savedIds.add(id);
+      else state.savedIds.delete(id);
+      persistSaved();
+      showToast(nowSaved ? 'Saved to watchlist' : 'Removed from watchlist');
+      if (state.category === 'saved') {
+        renderDeals();
+      } else {
+        saveBtn.setAttribute('aria-pressed', String(nowSaved));
+        saveBtn.setAttribute('aria-label', nowSaved ? 'Remove from watchlist' : 'Save to watchlist');
+        const svg = saveBtn.querySelector('svg');
+        if (svg) svg.setAttribute('fill', nowSaved ? 'currentColor' : 'none');
+        saveBtn.classList.remove('pop');
+        void saveBtn.offsetWidth;
+        saveBtn.classList.add('pop');
+        renderTabs();
+      }
+      return;
+    }
+
+    const jpToggle = e.target.closest('[data-jp-toggle]');
+    if (jpToggle) {
+      const id = jpToggle.dataset.jpToggle;
+      const box = jpToggle.parentElement.querySelector('[data-jp-box]');
+      const open = !state.expandedJp.has(id);
+      if (open) state.expandedJp.add(id);
+      else state.expandedJp.delete(id);
+      jpToggle.setAttribute('aria-expanded', String(open));
+      const lbl = jpToggle.querySelector('span');
+      if (lbl) lbl.textContent = open ? 'Hide JP title' : 'View JP title';
+      if (box) box.classList.toggle('open', open);
+      return;
+    }
+
+    const copyBtn = e.target.closest('[data-copy-text]');
+    if (copyBtn) {
+      copyText(copyBtn.dataset.copyText, 'Copied Japanese title');
+    }
+  });
+
+  $('btnHowFilters').addEventListener('click', () => openModal('modalFilter'));
+  $('footerHowBtn').addEventListener('click', () => openModal('modalFilter'));
+  $('btnSponsor').addEventListener('click', () => openModal('modalSponsor'));
+  $('copySponsorBtn').addEventListener('click', () => copyText($('sponsorEmailText').textContent, 'Copied sponsor email'));
+
+  document.querySelectorAll('[data-close]').forEach(btn => {
+    btn.addEventListener('click', () => closeModal(btn.dataset.close));
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(bd => {
+    bd.addEventListener('click', (e) => {
+      if (e.target === bd) closeModal(bd.id);
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-backdrop.open').forEach(m => closeModal(m.id));
+    }
+  });
+
+  loadDeals();
+})();
+</script>
+</body>
+</html>

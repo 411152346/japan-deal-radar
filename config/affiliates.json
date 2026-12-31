@@ -1,0 +1,29 @@
+{
+  "buyee": {
+    "enabled": false,
+    "affiliateParam": "",
+    "note": "Set enabled=true and affiliateParam (e.g. 'from=jpvaultradar') once Buyee partner account is approved."
+  },
+  "zenmarket": {
+    "enabled": false,
+    "refCode": "",
+    "note": "Set enabled=true and refCode (e.g. 'jpvaultradar') once ZenMarket affiliate code is issued."
+  },
+  "fromJapan": {
+    "enabled": false,
+    "affiliateParam": ""
+  },
+  "ebayPartnerNetwork": {
+    "enabled": false,
+    "campaignId": "",
+    "mkrid": "711-53200-19255-0",
+    "toolId": "10001",
+    "customId": "jpvaultradar"
+  },
+  "monetization": {
+    "sponsorEmail": "sponsor@jpvaultradar.com",
+    "apifyActorUrl": "https://apify.com/safeagent-labs/yahoo-auctions-japan-scraper",
+    "apifyStoreUrl": "https://apify.com/safeagent-labs",
+    "siteUrl": "https://jpvaultradar.pages.dev"
+  }
+}

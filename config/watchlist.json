@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "settings": {
+    "minSoldSamples": 5,
+    "minDiscountPct": 5.0,
+    "maxDiscountPct": 60.0,
+    "iqrMultiplier": 1.5,
+    "maxDealsTotal": 120,
+    "maxDealsPerModel": 10,
+    "yahooActivePerQuery": 40,
+    "yahooClosedPerQuery": 50,
+    "paypayActivePerQuery": 20,
+    "paypaySoldPerQuery": 20,
+    "requestDelaySeconds": 0.45
+  },
+  "categories": {
+    "cameras": {
+      "label": "Vintage Cameras",
+      "estProxyFeeUsd": 12.0,
+      "models": [
+        {
+          "model": "Nikon FM2",
+          "query": "Nikon FM2",
+          "ebayQuery": "Nikon FM2 film camera",
+          "minPriceJpy": 18000,
+          "maxPriceJpy": 140000,
+          "requiredAny": ["fm2", "fm-2", "fm２"],
+          "extraBanned": ["fm2n以外の", "ストラップ", "ワインダー", "md-12単体", "md12のみ"]
+        },
+        {
+          "model": "Canon AE-1 Program",
+          "query": "Canon AE-1 Program",
+          "ebayQuery": "Canon AE-1 Program 35mm",
+          "minPriceJpy": 10000,
+          "maxPriceJpy": 85000,
+          "requiredAny": ["ae-1", "ae1", "ae－1"],
+          "extraBanned": ["ae-1p用", "プログラム用", "ワインダーのみ", "パワーワインダーのみ"]
+        },
+        {
+          "model": "Contax T2",
+          "query": "Contax T2",
+          "ebayQuery": "Contax T2 film camera",
+          "minPriceJpy": 65000,
+          "maxPriceJpy": 320000,
+          "requiredAny": ["t2", "ｔ２"],
+          "extraBanned": ["t2用", "data backのみ", "データバックのみ", "ケース単体", "元箱のみ"]
+        },
+        {
+          "model": "Olympus OM-1",
+          "query": "Olympus OM-1",
+          "ebayQuery": "Olympus OM-1 35mm film camera",
+          "minPriceJpy": 10000,
+          "maxPriceJpy": 90000,
+          "requiredAny": ["om-1", "om1", "om－1"],
+          "extraBanned": ["om-10", "om10", "om-1用", "ワインダーのみ", "モータードライブのみ", "デジタル", "om system"]
+        },
+        {
+          "model": "Ricoh GR III",
+          "query": "Ricoh GR III",
+          "ebayQuery": "Ricoh GR III digital camera",
+          "minPriceJpy": 85000,
+          "maxPriceJpy": 260000,
+          "requiredAny": ["gr iii", "gr3", "grⅲ", "griii"],
+          "extraBanned": ["gr digital", "grデジタル", "grd", "gr ii", "gr2", "grⅱ", "gr iv", "gr4", "gv-1", "gv-2", "gw-4", "ga-1", "ga-2", "gh-3", "gc-12", "リングキャップ", "アルミリング", "フードアダプター", "レンズガード", "bj-11", "db-110", "kani", "本革製ソフトケース"]
+        }
+      ]
+    },
+    "tcg": {
+      "label": "Pokémon & TCG",
+      "estProxyFeeUsd": 7.0,
+      "models": [
+        {
+          "model": "Pokémon 151 Booster Box",
+          "query": "ポケモンカード 151 BOX",
+          "ebayQuery": "Pokemon Card 151 Japanese Booster Box sealed",
+          "minPriceJpy": 8000,
+          "maxPriceJpy": 65000,
+          "isSealedBox": true,
+          "requiredAny": ["151"],
+          "requiredBoxToken": true,
+          "extraBanned": ["ファイルセット", "カードファイル", "デッキシールド", "モンスターボールミラー", "ミラーのみ", "arコンプ", "exのみ", "マスターボールのみ", "マスターボール", "プロモ", "sar", "sr", "ur", "psa"]
+        },
+        {
+          "model": "Terastal Festival ex Box",
+          "query": "テラスタルフェスex BOX",
+          "ebayQuery": "Pokemon Terastal Festival ex Japanese Booster Box",
+          "minPriceJpy": 6000,
+          "maxPriceJpy": 38000,
+          "isSealedBox": true,
+          "requiredAny": ["テラスタルフェス"],
+          "requiredBoxToken": true,
+          "extraBanned": ["sar", "sr", "ur", "psa", "マスターボール", "ブイズのみ", "ミラー", "megaドリーム", "インフェルノ"]
+        },
+        {
+          "model": "One Piece Card Booster Box",
+          "query": "ワンピースカードゲーム BOX",
+          "ebayQuery": "One Piece Card Game Japanese Booster Box sealed",
+          "minPriceJpy": 6000,
+          "maxPriceJpy": 45000,
+          "isSealedBox": true,
+          "requiredAny": ["ワンピースカード", "ワンピース カードゲーム", "one piece card"],
+          "requiredBoxToken": true,
+          "extraBanned": ["スタートデッキ", "ドン!!", "ストレージ", "リーダーパラレル", "コミパラ", "パラレル", "psa", "sec", "sr", "sp", "プレミアムカードコレクション", "エンスカイ", "ぱろでぃ", "バラエティカード", "ウエハース", "食玩", "グミ", "クリアカード", "ブロマイド"]
+        },
+        {
+          "model": "Pikachu PSA 10",
+          "query": "ピカチュウ PSA10",
+          "ebayQuery": "Pikachu Japanese PSA 10 Pokemon",
+          "minPriceJpy": 8000,
+          "maxPriceJpy": 350000,
+          "requiredAny": ["ピカチュウ", "pikachu"],
+          "requiredAll": ["psa10"],
+          "extraBanned": ["psa9", "psa8", "psa7", "psa6", "psa 9", "psa 8", "鑑定ケース", "スリーブ", "フレーム", "ars", "bgs", "連番", "枚セット", "2枚", "3枚", "まとめ"]
+        },
+        {
+          "model": "Charizard SAR",
+          "query": "リザードン SAR",
+          "ebayQuery": "Charizard SAR Japanese Pokemon",
+          "minPriceJpy": 8000,
+          "maxPriceJpy": 250000,
+          "requiredAny": ["リザードン", "charizard"],
+          "requiredAll": ["sar"],
+          "extraBanned": ["オリパ", "くじ", "sr", "ssr", "rr", "ar", "chr", "ヒトカゲ", "リザードのみ", "傷あり", "折れ", "白かけ大", "へこみ", "連番", "枚セット"]
+        }
+      ]
+    },
+    "watches": {
+      "label": "JDM Watches",
+      "estProxyFeeUsd": 12.0,
+      "models": [
+        {
+          "model": "Seiko SARB033",
+          "query": "Seiko SARB033",
+          "ebayQuery": "Seiko SARB033 JDM automatic watch",
+          "minPriceJpy": 45000,
+          "maxPriceJpy": 200000,
+          "requiredAny": ["sarb033", "sarb-033"],
+          "extraBanned": ["sarb035", "sarb017", "sarb021", "sarb033と同じ", "社外ブレス", "ガラス", "ベゼル", "風防", "コマピン", "純正コマ", "パイプ"]
+        },
+        {
+          "model": "Seiko Alpinist",
+          "query": "Seiko Alpinist",
+          "ebayQuery": "Seiko Alpinist automatic watch JDM",
+          "minPriceJpy": 38000,
+          "maxPriceJpy": 220000,
+          "requiredAny": ["alpinist", "アルピニスト", "sarb017", "sbdc087", "sbdc089", "sbdc091", "sbdc115", "sbdc117", "sbdc119", "sbdc159", "sbdc137", "sbde"],
+          "extraBanned": ["時計ケース", "ストラップ", "nato", "メタルブレスのみ"]
+        },
+        {
+          "model": "Grand Seiko",
+          "query": "Grand Seiko",
+          "ebayQuery": "Grand Seiko watch Japan",
+          "minPriceJpy": 65000,
+          "maxPriceJpy": 650000,
+          "requiredAny": ["grand seiko", "グランドセイコー"],
+          "extraBanned": ["尾錠", "バックル", "コマのみ", "dバックル", "革ベルト", "時計ケース", "ディスプレイ", "カタログ", "パンフレット", "置時計", "ノベルティ", "ピンバッジ", "キャップ", "ボールペン", "タオル", "メガネ", "キーホルダー"]
+        },
+        {
+          "model": "King Seiko",
+          "query": "King Seiko",
+          "ebayQuery": "King Seiko watch Japan",
+          "minPriceJpy": 25000,
+          "maxPriceJpy": 350000,
+          "requiredAny": ["king seiko", "キングセイコー", "45ks", "44ks", "56ks", "52ks"],
+          "extraBanned": ["メダリオンのみ", "尾錠", "バックル", "風防のみ", "文字盤のみ", "リューズ", "竜頭", "ベルトのみ", "ブレスのみ", "ノベルティ"]
+        },
+        {
+          "model": "Casio Oceanus",
+          "query": "Casio Oceanus",
+          "ebayQuery": "Casio Oceanus watch JDM",
+          "minPriceJpy": 20000,
+          "maxPriceJpy": 280000,
+          "requiredAny": ["oceanus", "オシアナス", "ocw-"],
+          "extraBanned": ["コマのみ", "バンドのみ", "ベルトのみ", "バックル", "取説", "説明書", "箱のみ", "充電台"]
+        }
+      ]
+    },
+    "retro": {
+      "label": "Retro Consoles & Audio",
+      "estProxyFeeUsd": 14.0,
+      "models": [
+        {
+          "model": "Sony Walkman WM-D6C",
+          "query": "Sony Walkman WM-D6C",
+          "ebayQuery": "Sony Walkman WM-D6C",
+          "minPriceJpy": 35000,
+          "maxPriceJpy": 300000,
+          "requiredAny": ["wm-d6c", "wmd6c", "d6c"],
+          "extraBanned": ["ベルトのみ", "ギアのみ", "ピンチローラー", "コンデンサ", "キャリングケースのみ", "マイクのみ", "アダプターのみ", "acアダプタ"]
+        },
+        {
+          "model": "Game Boy Advance SP",
+          "query": "Game Boy Advance SP 本体",
+          "ebayQuery": "Game Boy Advance SP console Japan",
+          "minPriceJpy": 6500,
+          "maxPriceJpy": 55000,
+          "requiredAny": ["アドバンスsp", "advance sp", "gba sp", "gbasp", "ags-001", "ags-101"],
+          "extraBanned": ["ips交換キット", "外装シェル", "交換シェル", "バッテリー", "充電器", "充電ケーブル", "通信ケーブル", "液晶キット", "ボタンのみ", "ゴムのみ", "ソフト", "カセットのみ", "ソフトのみ"]
+        },
+        {
+          "model": "Nintendo 3DS LL",
+          "query": "Nintendo 3DS LL 本体",
+          "ebayQuery": "Nintendo 3DS LL console Japan",
+          "minPriceJpy": 9000,
+          "maxPriceJpy": 65000,
+          "requiredAny": ["3ds ll", "3dsll", "３ｄｓｌｌ", "３ds ll"],
+          "extraBanned": ["拡張スライドパッド", "充電器", "acアダプタ", "タッチペンのみ", "シェル", "カバー", "フィルム", "ポーチ", "ソフトのみ", "ソフトセットのみ", "sdカードのみ"]
+        },
+        {
+          "model": "PS Vita 2000",
+          "query": "PS Vita 2000 本体",
+          "ebayQuery": "PS Vita PCH-2000 console Japan",
+          "minPriceJpy": 11000,
+          "maxPriceJpy": 55000,
+          "requiredAny": ["vita", "pch-2000", "pch2000"],
+          "extraBanned": ["メモリーカードのみ", "メモカのみ", "充電ケーブル", "充電器", "ポーチのみ", "カバー", "ソフトのみ", "フィルム", "スティックのみ", "バッテリーのみ"]
+        },
+        {
+          "model": "Technics SL-1200",
+          "query": "Technics SL-1200",
+          "ebayQuery": "Technics SL-1200 turntable Japan",
+          "minPriceJpy": 30000,
+          "maxPriceJpy": 220000,
+          "requiredAny": ["sl-1200", "sl1200", "sl－1200"],
+          "extraBanned": ["ダストカバーのみ", "カバーのみ", "ヒンジのみ", "ヘッドシェルのみ", "シェルのみ", "カートリッジのみ", "ウェイトのみ", "スリップマット", "マットのみ", "アダプターのみ", "epアダプター", "インシュレーターのみ", "アームのみ", "トーンアームのみ", "プラッターのみ", "ピッチフェーダー", "照明のみ", "ライトのみ", "ランプのみ", "修理キット", "rcケーブル"]
+        }
+      ]
+    }
+  }
+}
