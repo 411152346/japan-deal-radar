@@ -1295,7 +1295,7 @@ def main() -> int:
             "buyeeEnabled": bool(affiliates.get("buyee", {}).get("enabled", False)),
             "zenmarketEnabled": bool(affiliates.get("zenmarket", {}).get("enabled", False)),
             "epnEnabled": bool(affiliates.get("ebayPartnerNetwork", {}).get("enabled", False)),
-            "sponsorEmail": monetization.get("sponsorEmail", "sponsor@jpvaultradar.com"),
+            "sponsorEmail": monetization.get("sponsorEmail", "longleafresources01@gmail.com"),
             "apifyActorUrl": monetization.get(
                 "apifyActorUrl",
                 "https://apify.com/safeagent-labs/yahoo-auctions-japan-scraper",
@@ -1316,7 +1316,7 @@ def main() -> int:
     OUTPUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_JSON.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    site_url = monetization.get("siteUrl", "https://jpvaultradar.pages.dev")
+    site_url = monetization.get("siteUrl", "https://411152346.github.io/japan-deal-radar/")
     write_rss(all_deals, generated_at, site_url, fx_rate)
 
     top_reasons = sorted(trap_reasons.items(), key=lambda x: -x[1])[:10]

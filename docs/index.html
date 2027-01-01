@@ -96,6 +96,8 @@ button{cursor:pointer}
   white-space:nowrap;transition:border-color .16s,color .16s,background .16s;
 }
 .nav-btn:hover{border-color:var(--line-strong);color:var(--text);background:var(--surface-hover)}
+.nav-btn.pro-btn{border-color:var(--emerald-line);background:var(--emerald-soft);color:#6ee7b7}
+.nav-btn.pro-btn:hover{border-color:var(--emerald);background:rgba(16,185,129,0.22);color:#ecfdf5}
 .nav-btn.saved-active{border-color:rgba(251,113,133,0.48);color:#fda4af;background:var(--rose-soft)}
 .nav-btn .cnt{
   font-family:var(--mono);font-size:11px;padding:1px 6px;border-radius:999px;
@@ -466,7 +468,7 @@ button{cursor:pointer}
 
 /* Monetization & Footer */
 .biz-band{
-  display:grid;grid-template-columns:1.2fr 1fr;gap:16px;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;
   padding:24px 0 22px;border-top:1px solid var(--line);
 }
 .biz-card{
@@ -480,6 +482,7 @@ button{cursor:pointer}
   font-size:10px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;
   padding:3px 8px;border-radius:99px;
 }
+.biz-tag.emerald{background:var(--emerald-soft);border:1px solid var(--emerald-line);color:#6ee7b7}
 .biz-tag.sky{background:var(--sky-soft);border:1px solid var(--sky-line);color:#7dd3fc}
 .biz-tag.gold{background:var(--amber-soft);border:1px solid var(--amber-line);color:#fcd34d}
 .biz-card h3{margin:6px 0 4px;font-size:15.5px;color:#f8fafc}
@@ -491,8 +494,27 @@ button{cursor:pointer}
   transition:all .15s;
 }
 .biz-btn:hover{border-color:var(--sky);color:#bae6fd;background:var(--sky-soft)}
+.biz-btn.emerald{border-color:var(--emerald-line);background:var(--emerald-soft);color:#6ee7b7}
+.biz-btn.emerald:hover{filter:brightness(1.12)}
 .biz-btn.amber{border-color:var(--amber-line);background:var(--amber-soft);color:#fde68a}
 .biz-btn.amber:hover{filter:brightness(1.1)}
+.alert-group{margin:12px 0}
+.alert-label{display:block;font-size:12px;font-weight:700;color:var(--text-sub);margin-bottom:7px}
+.alert-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.alert-check{
+  display:flex;align-items:center;gap:8px;padding:8px 10px;border-radius:9px;
+  background:var(--surface-deep);border:1px solid var(--line);
+  font-size:12.5px;color:#e2e8f0;cursor:pointer;user-select:none;
+}
+.alert-check:has(input:checked){border-color:var(--emerald-line);background:var(--emerald-soft);color:#ecfdf5}
+.alert-check input{accent-color:var(--emerald);margin:0}
+.alert-input{
+  width:100%;height:38px;padding:0 12px;border-radius:9px;
+  background:var(--surface-deep);border:1px solid var(--line-strong);
+  font-size:13px;color:var(--text);outline:none;
+}
+.alert-input:focus{border-color:var(--emerald);box-shadow:0 0 0 3px rgba(16,185,129,0.16)}
+@media (max-width:480px){.alert-checks{grid-template-columns:1fr}}
 
 .footer{
   padding:18px 0 38px;border-top:1px solid var(--line);
@@ -550,6 +572,11 @@ button{cursor:pointer}
   margin:14px 0;
 }
 .email-row code{font-family:var(--mono);font-size:13px;color:#7dd3fc;word-break:break-all}
+@media (max-width:480px){
+  .email-row{flex-direction:column;align-items:stretch;gap:8px}
+  .email-row code{font-size:11.5px;text-align:center}
+  .email-row .copy-jp{width:100%;justify-content:center}
+}
 
 /* Toast */
 .toast{
@@ -625,6 +652,10 @@ button{cursor:pointer}
     </div>
 
     <nav class="nav-actions" aria-label="Utility navigation">
+      <button type="button" class="nav-btn pro-btn" id="navProAlerts" aria-label="Pro Instant Alerts">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span class="hide-xs">Pro Alerts</span>
+      </button>
       <button type="button" class="nav-btn" id="btnSavedNav" aria-label="View saved watchlist">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
         <span class="hide-xs">Saved</span>
@@ -743,6 +774,19 @@ button{cursor:pointer}
 
   <section class="wrap">
     <div class="biz-band">
+      <div class="biz-card">
+        <div>
+          <span class="biz-tag emerald">Pro Early Access · $12/mo</span>
+          <h3>Catch underpriced Japan finds before they sell</h3>
+          <p>The free site refreshes every 6 hours. Join early access for 15-minute scans, custom model watchlists, and instant alerts filtered against junk &amp; empty boxes.</p>
+        </div>
+        <div class="biz-links">
+          <button type="button" class="biz-btn emerald" id="btnProAlerts">
+            Request Pro Alerts
+          </button>
+        </div>
+      </div>
+
       <div class="biz-card">
         <div>
           <span class="biz-tag sky">Data API &amp; Automation</span>
@@ -872,12 +916,51 @@ button{cursor:pointer}
       </div>
     </div>
     <div class="email-row">
-      <code id="sponsorEmailText">sponsor@example.com</code>
+      <code id="sponsorEmailText">longleafresources01@gmail.com</code>
       <button type="button" class="copy-jp" id="copySponsorBtn">Copy Email</button>
     </div>
-    <a class="cta-primary" id="sponsorMailto" href="mailto:sponsor@example.com?subject=Sponsor%20JP%20Vault%20Radar">
+    <a class="cta-primary" id="sponsorMailto" href="mailto:longleafresources01@gmail.com?subject=Sponsor%20JP%20Vault%20Radar">
       Email for Monthly Availability ↗
     </a>
+  </div>
+</div>
+
+<!-- Pro Alerts Modal -->
+<div class="modal-backdrop" id="modalAlerts" role="dialog" aria-modal="true" aria-labelledby="modalAlertsTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <span class="biz-tag emerald" style="margin-bottom:6px">Pro Early Access · $12/mo</span>
+        <h2 id="modalAlertsTitle">Instant Japan Deal Alerts</h2>
+      </div>
+      <button type="button" class="modal-close" data-close="modalAlerts" aria-label="Close modal">&times;</button>
+    </div>
+    <p style="margin:0 0 12px;font-size:13.5px;color:var(--text-sub);line-height:1.55">
+      The public radar refreshes every <strong>6 hours</strong>. Underpriced Buy It Now finds on Yahoo! Auctions JP and PayPay Flea often sell in under 20 minutes. Pro Early Access gives you <strong>15-minute scans</strong>, custom model watchlists, and the same automated trap shield.
+    </p>
+    <div class="alert-group">
+      <div class="alert-label">Pick categories to track</div>
+      <div class="alert-checks">
+        <label class="alert-check"><input type="checkbox" name="alertCat" value="Vintage Cameras" checked> Vintage Cameras</label>
+        <label class="alert-check"><input type="checkbox" name="alertCat" value="Pokémon & TCG" checked> Pokémon &amp; TCG</label>
+        <label class="alert-check"><input type="checkbox" name="alertCat" value="JDM Watches"> JDM Watches</label>
+        <label class="alert-check"><input type="checkbox" name="alertCat" value="Retro Consoles & Audio"> Retro Consoles &amp; Audio</label>
+      </div>
+    </div>
+    <div class="alert-group">
+      <label class="alert-label" for="alertModelsInput">Specific models or keywords (optional)</label>
+      <input id="alertModelsInput" class="alert-input" type="text" placeholder="e.g. Contax T2, Ricoh GR1, 151 Booster Box, Seiko SARB033">
+    </div>
+    <div class="email-row">
+      <code id="alertsEmailText">longleafresources01@gmail.com</code>
+      <button type="button" class="copy-jp" id="copyAlertsBtn">Copy Email</button>
+    </div>
+    <a class="cta-primary" id="alertsMailto" href="mailto:longleafresources01@gmail.com?subject=JP%20Vault%20Radar%20Pro%20Alerts%20%E2%80%94%20Early%20Access">
+      Email to Join Pro Early Access ↗
+    </a>
+    <p style="margin:10px 0 0;font-size:11.5px;color:var(--text-dim);line-height:1.45">
+      No payment collected today — reply once invited to lock in the early-access rate.
+    </p>
   </div>
 </div>
 
@@ -1057,14 +1140,40 @@ button{cursor:pointer}
     $('linkApifyStore').href = storeUrl;
 
     const email = (typeof aff.sponsorEmail === 'string' && aff.sponsorEmail.includes('@'))
-      ? aff.sponsorEmail : 'sponsor@example.com';
+      ? aff.sponsorEmail : 'longleafresources01@gmail.com';
+    activeContactEmail = email;
     $('sponsorEmailText').textContent = email;
     $('sponsorMailto').href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent('Sponsor JP Vault Radar')}`;
+    $('alertsEmailText').textContent = email;
+    updateAlertsMailto();
 
     const anyAff = Boolean(aff.buyeeEnabled || aff.zenmarketEnabled || aff.epnEnabled);
     $('affiliateDisclosure').innerHTML = anyAff
       ? '<strong>Affiliate Disclosure:</strong> Some outbound proxy and eBay links are affiliate links — we may earn a small commission at zero extra cost to you, keeping this radar free and updated every 6 hours.'
       : '<strong>Affiliate Disclosure:</strong> Outbound links go directly to Buyee, ZenMarket, FromJapan, and eBay sold comps (no active affiliate tracking on current feed). Future releases may include disclosed partner IDs at no extra cost to buyers.';
+  }
+
+  let activeContactEmail = 'longleafresources01@gmail.com';
+
+  function updateAlertsMailto() {
+    const emailEl = $('alertsEmailText');
+    const mailEl = $('alertsMailto');
+    if (!emailEl || !mailEl) return;
+    const email = activeContactEmail || 'longleafresources01@gmail.com';
+    const checked = Array.from(document.querySelectorAll('#modalAlerts input[name="alertCat"]:checked'))
+      .map(el => el.value);
+    const customModels = ($('alertModelsInput') && $('alertModelsInput').value.trim()) || '';
+    const subject = 'JP Vault Radar Pro Alerts — Early Access';
+    const lines = [
+      'Hi JP Vault Radar team,',
+      '',
+      'I would like to join Pro Early Access ($12/mo) for faster Japan deal alerts.',
+      `Categories: ${checked.length ? checked.join(', ') : 'All categories'}`,
+      `Specific models / keywords: ${customModels || '(none yet)'}`,
+      '',
+      'Please let me know once Pro Alerts spots open up.'
+    ];
+    mailEl.href = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
   }
 
   function getCategoryCounts() {
@@ -1493,6 +1602,13 @@ button{cursor:pointer}
   $('footerHowBtn').addEventListener('click', () => openModal('modalFilter'));
   $('btnSponsor').addEventListener('click', () => openModal('modalSponsor'));
   $('copySponsorBtn').addEventListener('click', () => copyText($('sponsorEmailText').textContent, 'Copied sponsor email'));
+  $('navProAlerts').addEventListener('click', () => { updateAlertsMailto(); openModal('modalAlerts'); });
+  $('btnProAlerts').addEventListener('click', () => { updateAlertsMailto(); openModal('modalAlerts'); });
+  $('copyAlertsBtn').addEventListener('click', () => copyText($('alertsEmailText').textContent, 'Copied email address'));
+  document.querySelectorAll('#modalAlerts input[name="alertCat"]').forEach(cb => {
+    cb.addEventListener('change', updateAlertsMailto);
+  });
+  $('alertModelsInput').addEventListener('input', updateAlertsMailto);
 
   document.querySelectorAll('[data-close]').forEach(btn => {
     btn.addEventListener('click', () => closeModal(btn.dataset.close));
@@ -1508,6 +1624,7 @@ button{cursor:pointer}
     }
   });
 
+  updateAlertsMailto();
   loadDeals();
 })();
 </script>
